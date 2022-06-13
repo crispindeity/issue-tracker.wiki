@@ -1,9 +1,7 @@
-### 📌 Commit
-
 ```
-[계정명/저장소이름#이슈번호] Type: 커밋 제목 
+[ID/repository name#issue number] Type: commit title
 
-커밋에 대한 설명
+Description
 ```
 
 | Type             | Description                                                                                       |
