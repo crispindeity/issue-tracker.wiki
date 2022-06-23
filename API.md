@@ -56,14 +56,16 @@
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -85,14 +87,16 @@
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -131,14 +135,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -160,14 +166,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -203,14 +211,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -265,14 +275,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -303,14 +315,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -332,14 +346,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -370,14 +386,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -408,14 +426,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -437,14 +457,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -476,14 +498,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -514,14 +538,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -543,14 +569,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -591,14 +619,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -627,14 +657,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -664,14 +696,16 @@ List 형태로 각 이슈가 담긴다.
     "labels": [
       {
         "id" : 1,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       },
       {
         "id" : 2,
-        "name" : "레이블 이름"
+        "title" : "레이블 이름",
+        "backgroundColor": "배경색"
       }
     ],
-    "mileStoneName": "마일스톤 이름",
+    "mileStoneTitle": "마일스톤 이름",
     "assignees" : [
       {
         "id" : 1,
@@ -882,7 +916,7 @@ List 형태로 각 이슈가 담긴다.
       "name": "레이블 이름"
     }
   ],
-  "mileStoneName" : "마일스톤 이름",
+  "mileStoneTitle" : "마일스톤 이름",
   "mileStoneDescription" : "마일스톤 설명"
 }
 
@@ -1009,8 +1043,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 {
   "labelTitle": "레이블 제목", 
   "labelDescription": "레이블 설명",
-  "labelBackgroundColor": "배경색", 
-  "labelTextColor": "글자색" 
+  "labelBackgroundColor": "배경색"
 }
 ```
 ### 레이블 편집 API
@@ -1021,8 +1054,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 {
   "labelTitle": "레이블 제목", 
   "labelDescription": "레이블 설명",
-  "labelBackgroundColor": "배경색", 
-  "labelTextColor": "글자색" 
+  "labelBackgroundColor": "배경색"
 }
 ```
 
