@@ -17,4 +17,4 @@
 - Issue 와 Label 객체를 예로 들었을 떄, 서로는 다대다 관계이다.
 - @ManyToMany 를 쓰는게 아닌, 연결 테이블을 만들어서 엔티티로 승격한 뒤 그곳이 연관관계의 주인이 되어서 두 개의 외래 키를 관리하도록 한다.
 - 생각해보면 Issue 에서는 Label 을 빈번히 조회할 듯해서 List<IssueLabel> 필드가 필요하지만, 역방향으로 조회는 거의 일어나지 않을 것 같다고 생각했다.
-- 따라서 Label 객체에서는 따로 @OneToMany 로 List<IssueLabel> 을 양방향 매핑하지 않았음.
+- 따라서 Label 객체에서는 따로 @OneToMany 로 List<IssueLabel> 을 양방향 매핑하지 않았고, 개발 중 필요하다고 판단되면 추가하면 될 것 같다.
