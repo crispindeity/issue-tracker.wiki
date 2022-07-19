@@ -13,8 +13,15 @@
 - Refresh Token 을 바디에 담는다면 인터셉터에서 `/refresh` 경로를 제외시켜줘야 해당 URL 이 인터셉터에 잡히지 않고 따로 만들어놓은 checkRefreshToken() 를 타게되면서 유효하지 않은 refreshToken 을 검증할 수 있게 된다.
 - 어떤 방식이 맞는건지 ?
 
-#### 💡 다대다 관계에서 항상 @OneToMany - @ManyToOne - @OneToMany 로 쪼개서 매핑애햐 할까 ?
+#### 💡 다대다 관계에서 항상 @OneToMany - @ManyToOne - @OneToMany 로 쪼개서 매핑해야 할까 ?
 - Issue 와 Label 객체를 예로 들었을 떄, 서로는 다대다 관계이다.
 - @ManyToMany 를 쓰는게 아닌, 연결 테이블을 만들어서 엔티티로 승격한 뒤 그곳이 연관관계의 주인이 되어서 두 개의 외래 키를 관리하도록 한다.
 - 생각해보면 Issue 에서는 Label 을 빈번히 조회할 듯해서 List<IssueLabel> 필드가 필요하지만, 역방향으로 조회는 거의 일어나지 않을 것 같다고 생각했다.
 - 따라서 Label 객체에서는 따로 @OneToMany 로 List<IssueLabel> 을 양방향 매핑하지 않았고, 개발 중 필요하다고 판단되면 추가하면 될 것 같다.
+
+#### 💡 공부할만한 주제
+1. Update 시 PathMapping 과 PostMaaping 중 어떤 Mapping 을 사용해야 할까?
+2. NoSuchArgumentException / IlligalArgumentException / CustomException 중 어떤 Exception 을 쓸까 ?
+3. 언제 @Transactional 을 사용해야 하며 readOnly = true 옵션은 꼭 필요한가 ? 사용하지 않는다면 어떻게 될까 ?
+4. Validation 어노테이션 중 @Size, @Length, @Min, @Max 의 차이점은 뭘까 ?
+5. @BeforEach 와 같은 clear 어노테이션이 없어도 잘 돌아가는데 이건 왜 이럴까 ?
