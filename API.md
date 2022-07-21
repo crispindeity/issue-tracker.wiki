@@ -1265,26 +1265,26 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 ```json
 {
-  "allMileStonesCount": 2,
-  "openMileStonesCount": 2,
-  "closedMileStonesCount": 0,
-  "mileStones": [
+  "allMilestonesCount": 2,
+  "openMilestonesCount": 2,
+  "closedMilestonesCount": 0,
+  "milestones": [
     {
       "id": 1,
       "title": "마일스톤 제목",
+      "startDate": "yyyy-MM-dd HH:mm:ss",
       "endDate": "yyyy-MM-dd HH:mm:ss",
       "description": "마일스톤 설명",
-      "openIssueCount": 1,
-      "closedIssueCount": 1
+      "milestoneStatus": "OPEN"
     },
     {
       "id": 2,
       "title": "마일스톤 제목",
+      "startDate": "yyyy-MM-dd HH:mm:ss",
       "endDate": "yyyy-MM-dd HH:mm:ss",
       "description": "마일스톤 설명",
-      "openIssueCount": 1,
-      "closedIssueCount": 1
-    }
+      "milestoneStatus": "OPEN"
+    },
   ]
 }
 ```
@@ -1298,6 +1298,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 ```json
 {
   "title": "마일스톤 제목",
+  "startDate": "yyyy-MM-dd HH:mm:ss",
   "endDate": "yyyy-MM-dd HH:mm:ss",
   "description": "마일스톤 설명"
 }
@@ -1307,11 +1308,12 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 마일스톤 편집 시 Client -> Server Request
 
-> PATCH `/milestones/{id}`
+> POST `/milestones/{id}`
 
 ```json
 {
   "title": "마일스톤 제목",
+  "startDate": "yyyy-MM-dd HH:mm:ss",
   "endDate": "yyyy-MM-dd HH:mm:ss",
   "description": "마일스톤 설명"
 }
