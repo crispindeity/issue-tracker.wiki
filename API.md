@@ -62,7 +62,7 @@
         {
             "id": 1,
             "title": "Update Validation Test",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "OPEN",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -121,7 +121,7 @@
         {
             "id": 2,
             "title": "issueTitle2",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -146,7 +146,7 @@
         {
             "id": 4,
             "title": "issueContent3",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": " ",
@@ -165,7 +165,7 @@
         {
             "id": 5,
             "title": "issueContent4",
-            "author": "88888888",
+            "author": "000000",
             "createAt": "2022-08-01",
             "issueStatus": "CLOSE",
             "milestoneTitle": " ",
@@ -182,7 +182,7 @@
         {
             "id": 6,
             "title": "issueTitle5",
-            "author": "88888888",
+            "author": "000000",
             "createAt": "2022-08-01",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -207,7 +207,7 @@
         {
             "id": 7,
             "title": "issueTitle6",
-            "author": "88888888",
+            "author": "000000",
             "createAt": "2022-08-01",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -232,7 +232,7 @@
         {
             "id": 8,
             "title": "issueTitle7",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-08-02",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -257,7 +257,7 @@
         {
             "id": 9,
             "title": "",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-08-09",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -307,7 +307,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 1,
             "title": "Update Validation Test",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "OPEN",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -366,7 +366,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 6,
             "title": "issueTitle5",
-            "author": "88888888",
+            "author": "000000",
             "createAt": "2022-08-01",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -391,7 +391,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 7,
             "title": "issueTitle6",
-            "author": "88888888",
+            "author": "000000",
             "createAt": "2022-08-01",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -416,7 +416,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 8,
             "title": "issueTitle7",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-08-02",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -441,7 +441,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 9,
             "title": "",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-08-09",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -482,7 +482,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 2,
             "title": "issueTitle2",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -507,7 +507,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 4,
             "title": "issueContent3",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": " ",
@@ -526,7 +526,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 5,
             "title": "issueContent4",
-            "author": "88888888",
+            "author": "000000",
             "createAt": "2022-08-01",
             "issueStatus": "CLOSE",
             "milestoneTitle": " ",
@@ -578,7 +578,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 1,
             "title": "Update Validation Test",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "OPEN",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -637,7 +637,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 2,
             "title": "issueTitle2",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -662,7 +662,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 4,
             "title": "issueContent3",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": " ",
@@ -681,7 +681,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 8,
             "title": "issueTitle7",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-08-02",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -706,7 +706,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 9,
             "title": "",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-08-09",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -734,7 +734,7 @@ List 형태로 각 이슈가 담긴다.
 
 #### 자신이 작성한 이슈 중 닫힌 이슈일 때 Server -> Client Response
 
-> GET `api/issues/created_by/me?status=close`
+> GET `/api/issues/created_by/me?status=close`
 
 ```json
 {
@@ -745,7 +745,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 2,
             "title": "issueTitle2",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -770,7 +770,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 4,
             "title": "issueContent3",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": " ",
@@ -792,7 +792,7 @@ List 형태로 각 이슈가 담긴다.
 
 #### 자신이 작성한 이슈 중 열린 이슈일 때 Server -> Client Response
 
-> GET `/issues/created_by/me?status=open`
+> GET `/api/issues/created_by/me?status=open`
 
 ```json
 {
@@ -803,7 +803,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 1,
             "title": "Update Validation Test",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "OPEN",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -862,7 +862,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 8,
             "title": "issueTitle7",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-08-02",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -887,7 +887,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 9,
             "title": "",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-08-09",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -927,7 +927,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 1,
             "title": "Update Validation Test",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "OPEN",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -986,7 +986,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 2,
             "title": "issueTitle2",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -1011,7 +1011,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 6,
             "title": "issueTitle5",
-            "author": "88888888",
+            "author": "000000",
             "createAt": "2022-08-01",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -1036,7 +1036,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 7,
             "title": "issueTitle6",
-            "author": "88888888",
+            "author": "000000",
             "createAt": "2022-08-01",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -1061,7 +1061,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 8,
             "title": "issueTitle7",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-08-02",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -1086,7 +1086,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 9,
             "title": "",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-08-09",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -1114,7 +1114,7 @@ List 형태로 각 이슈가 담긴다.
 
 #### 닫힌 이슈 중 자신에게 할당된 이슈일 때, Server -> Client Response
 
-> GET `api/issues/assignee_by/me?status=close`
+> GET `/api/issues/assignee_by/me?status=close`
 
 ```json
 {
@@ -1125,7 +1125,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 2,
             "title": "issueTitle2",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -1153,7 +1153,7 @@ List 형태로 각 이슈가 담긴다.
 
 #### 열린 이슈 중 자신에게 할당된 이슈일 때, Server -> Client Response
 
-> GET `/issues/managed_by?status=open&id=myID`
+> GET `/api/issues/managed_by?status=open&id=myID`
 > myID: 현재 로그인 되어있는 계정의 아이디
 
 ```json
@@ -1238,7 +1238,7 @@ List 형태로 각 이슈가 담긴다.
 ####
 내가 댓글을 남긴 모든 이슈 조회 Server -> Client Response
 
-> GET `api/issues/commented_by/me
+> GET `/api/issues/commented_by/me
 ```json
 {
     "openIssueCount": 1,
@@ -1248,7 +1248,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 2,
             "title": "issueTitle2",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -1273,7 +1273,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 4,
             "title": "issueContent3",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": " ",
@@ -1292,7 +1292,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 1,
             "title": "Update Validation Test",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "OPEN",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -1354,7 +1354,7 @@ List 형태로 각 이슈가 담긴다.
 
 #### 내가 댓글을 남긴 이슈 중 닫힌 이슈일 때 Server -> Client Response
 
-> GET `api/issues/commented_by/me?status=closed`
+> GET `/api/issues/commented_by/me?status=closed`
 
 ```json
 {
@@ -1365,7 +1365,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 2,
             "title": "issueTitle2",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -1390,7 +1390,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 4,
             "title": "issueContent3",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": " ",
@@ -1423,7 +1423,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 1,
             "title": "Update Validation Test",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "OPEN",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -1510,7 +1510,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 2,
             "title": "issueTitle2",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -1535,7 +1535,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 6,
             "title": "issueTitle5",
-            "author": "88888888",
+            "author": "000000",
             "createAt": "2022-08-01",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -1560,7 +1560,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 7,
             "title": "issueTitle6",
-            "author": "88888888",
+            "author": "000000",
             "createAt": "2022-08-01",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -1585,7 +1585,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 8,
             "title": "issueTitle7",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-08-02",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -1624,7 +1624,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 2,
             "title": "issueTitle2",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-07-28",
             "issueStatus": "CLOSE",
             "milestoneTitle": "마일스톤 타이틀\n",
@@ -1652,7 +1652,7 @@ List 형태로 각 이슈가 담긴다.
 
 #### 이슈 제목으로 검색 시 모든 열린 이슈 조회 Server -> Client Response
 
-> GET `api/issues?title=이슈타이틀&status=open`
+> GET `/api/issues?title=이슈타이틀&status=open`
 
 ```json
 {
@@ -1663,7 +1663,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 6,
             "title": "issueTitle5",
-            "author": "88888888",
+            "author": "000000",
             "createAt": "2022-08-01",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -1688,7 +1688,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 7,
             "title": "issueTitle6",
-            "author": "88888888",
+            "author": "000000",
             "createAt": "2022-08-01",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -1713,7 +1713,7 @@ List 형태로 각 이슈가 담긴다.
         {
             "id": 8,
             "title": "issueTitle7",
-            "author": "79444040",
+            "author": "000000",
             "createAt": "2022-08-02",
             "issueStatus": "OPEN",
             "milestoneTitle": " ",
@@ -1742,7 +1742,7 @@ List 형태로 각 이슈가 담긴다.
 </details>
 
 ---
-- 시간 관계상 보류된 API
+> 시간 관계상 보류된 API
 <details>
 <summary>📌이슈 탭 API</summary>
 
@@ -1772,7 +1772,7 @@ List 형태로 각 이슈가 담긴다.
 
 #### 하나의 이슈 상태를 수정할 때 Client -> Server Request
 
-> PATCH `/issues/{id}/{status}
+> POST `api/issues/{id}/{status}
 > 이슈의 상태는 현재 상태의 반대를 요청한다. 예를 들어 `open`인 이슈는 `closed`를 보내고, `closed`이슈는 `open`을 보낸다.
 
 ```json
@@ -1790,7 +1790,7 @@ List 형태로 각 이슈가 담긴다.
 
 #### 여러 개의 이슈 상태를 수정할 때 Client -> Server Request
 
-> PATCH `/issues/{issueId}/{requestIssueStatus}`
+> POST `/api/issues/{issueId}/{requestIssueStatus}`
 > 이슈의 상태는 현재 상태의 반대를 요청한다. 예를 들어 `open`인 이슈는 `closed`를 보내고, `closed`이슈는 `open`을 보낸다.
 > 예시: `/issues/1,2,3/open`
 
@@ -1819,6 +1819,7 @@ List 형태로 각 이슈가 담긴다.
 ```
 
 </details>
+
 ---
 
 <details>
@@ -1832,7 +1833,7 @@ List 형태로 각 이슈가 담긴다.
 
 #### 이슈 작성 시 Client -> Server Request
 
-> POST `api/issues`
+> POST `/api/issues`
 
 ```json
 {
@@ -1864,14 +1865,14 @@ List 형태로 각 이슈가 담긴다.
 
 #### 이슈 상세 페이지 접속 시, Server -> Client Response
 
-> GET `api/issues/{id}`
+> GET `/api/issues/{id}`
 
 ```json
 {
  {
     "id": 1,
     "title": "Update Validation Test",
-    "author": "79444040",
+    "author": "000000",
     "createAt": "2022-07-28",
     "issueStatus": "OPEN",
     "milestoneTitle": "마일스톤 타이틀\n",
@@ -1937,7 +1938,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 제목 편집 시 Client -> Server Request
 
-> PATCH `api/issues/{id}`
+> POST `/api/issues/{id}`
 
 ```json
 {
@@ -1949,7 +1950,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 코멘트 작성 시 Client -> Server Request
 
-> POST `api/comments`
+> POST `/api/comments`
 
 ```json
 {
@@ -1962,7 +1963,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 코멘트 편집 시 Client -> Server Request
 
-> POST `api/comments/{id}`
+> POST `/api/comments/{id}`
 
 ```json
 {
@@ -1986,7 +1987,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 레이블 목록에 접속했을 때, Server -> Client Response
 
-> GET `api/labels`
+> GET `/api/labels`
 
 ```json
 {
@@ -2021,7 +2022,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 레이블 추가 시 Client -> Server Request
 
-> POST `/labels`
+> POST `/api/labels`
 
 ```json
 {
@@ -2036,7 +2037,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 레이블 편집 시 Client -> Server Request
 
-> POST `api/labels/{id}`
+> POST `/api/labels/{id}`
 
 ```json
 {
@@ -2051,7 +2052,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 레이블 삭제 시 Client -> Server Request
 
-> DELETE `api/labels/{id}`
+> DELETE `/api/labels/{id}`
 
 ```json
 {
@@ -2075,7 +2076,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 마일스톤 목록 접속 시 Server -> Client Response
 
-> GET `api/milestones`
+> GET `/api/milestones`
 
 ```json
 {
@@ -2107,7 +2108,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 마일스톤 추가 시 Client -> Server Request
 
-> POST `api/milestones`
+> POST `/api/milestones`
 
 ```json
 {
@@ -2123,7 +2124,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 마일스톤 편집 시 Client -> Server Request
 
-> POST `api/milestones/{id}`
+> POST `/api/milestones/{id}`
 
 ```json
 {
@@ -2138,7 +2139,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 마일스톤 삭제 시 Client -> Server Request
 
-> DELETE `api/milestones/{id}`
+> DELETE `/api/milestones/{id}`
 
 ```json
 {
@@ -2159,7 +2160,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 담당자 목록 (+ 버튼 클릭) 클릭 시, Sever -> Client Response
 
-> GET `api/assignees`
+> GET `/api/assignees`
 
 ```json
 {
