@@ -51,91 +51,244 @@
 
 #### 모든 이슈 리스트 확인 시 Server -> Client Response
 
-> GET `/issues`
+> GET `/api/issues`
 
 ```json
 {
-  "openIssueCount": "열린 이슈 개수",
-  "closedIssueCount": "닫힌 이슈 개수",
-  "labelCount": "레이블 개수",
-  "milleStoneCount": "마일스톤 개수",
-  "issues": [
-    {
-      "id": 1,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
+    "openIssueCount": 5,
+    "closedIssueCount": 3,
+    "labelCount": 3,
+    "issues": [
         {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 1,
+            "title": "Update Validation Test",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "OPEN",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 4,
+                    "author": "juni8453",
+                    "image": "Comment image4",
+                    "content": "Comment content4",
+                    "createdAt": "2022-08-03"
+                },
+                {
+                    "id": 1,
+                    "author": "juni8453",
+                    "image": "Comment image",
+                    "content": "Comment content",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                },
+                {
+                    "id": 3,
+                    "title": "test3",
+                    "description": "test3",
+                    "backgroundColor": "#345345",
+                    "textColor": "#345345"
+                },
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "description": "test2",
+                    "backgroundColor": "#234234",
+                    "textColor": "#234234"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                },
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "image": "test2"
+                }
+            ]
         },
         {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
+            "id": 2,
+            "title": "issueTitle2",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 2,
+                    "author": "juni8453",
+                    "image": "Comment image2",
+                    "content": "Comment content2",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         },
         {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
-        }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "open"
-    },
-    {
-      "id": 2,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
-        {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 4,
+            "title": "issueContent3",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": " ",
+            "comments": [
+                {
+                    "id": 3,
+                    "author": "juni8453",
+                    "image": "Comment image3",
+                    "content": "Comment content3",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": []
         },
         {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
+            "id": 5,
+            "title": "issueContent4",
+            "author": "88888888",
+            "createAt": "2022-08-01",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "image": "test2"
+                }
+            ]
         },
         {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
+            "id": 6,
+            "title": "issueTitle5",
+            "author": "88888888",
+            "createAt": "2022-08-01",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "title": "issueTitle6",
+            "author": "88888888",
+            "createAt": "2022-08-01",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "title": "issueTitle7",
+            "author": "79444040",
+            "createAt": "2022-08-02",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "title": "",
+            "author": "79444040",
+            "createAt": "2022-08-09",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "closed"
-    }
-  ]
+    ]
 }
 
 
 /*
 List 형태로 각 이슈가 담긴다.
 모든 이슈가 보이기 때문에 Open, closed 이슈 모두가 담겨야 한다. 
-각 이슈 객체는 댓글을 남긴 사용자들의 리스트를 가지고 있다.
-댓글을 있을 수도 있고, 없을 수도 있다.
-만약 댓글이 없다면 빈 리스트가 Response 된다.
+각 이슈 객체는 milestoneTitle, comment 리스트, labels 리스트, assignees 리스트를 가진다.
+위의 리스트들과 milestoneTitle 은 비어있을 수도 있다.
+만약 비어있다면 milestoneTitle 은 공백 또는 null, 리스트는 빈 값으로 Response 된다.
 */
 ```
 
@@ -143,142 +296,252 @@ List 형태로 각 이슈가 담긴다.
 
 #### 열린 이슈 리스트 확인 시 Server -> Client Response
 
-> GET `/issues/{status}`
+> GET `/api/issues/{status}`
 
 ```json
 {
-  "openIssueCount": "열린 이슈 개수",
-  "closedIssueCount": "닫힌 이슈 개수",
-  "labelCount": "레이블 개수",
-  "milleStoneCount": "마일스톤 개수",
-  "issues": [
-    {
-      "id": 1,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
+    "openIssueCount": 5,
+    "closedIssueCount": 3,
+    "labelCount": 3,
+    "issues": [
         {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 1,
+            "title": "Update Validation Test",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "OPEN",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 4,
+                    "author": "juni8453",
+                    "image": "Comment image4",
+                    "content": "Comment content4",
+                    "createdAt": "2022-08-03"
+                },
+                {
+                    "id": 1,
+                    "author": "juni8453",
+                    "image": "Comment image",
+                    "content": "Comment content",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 3,
+                    "title": "test3",
+                    "description": "test3",
+                    "backgroundColor": "#345345",
+                    "textColor": "#345345"
+                },
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                },
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "description": "test2",
+                    "backgroundColor": "#234234",
+                    "textColor": "#234234"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "image": "test2"
+                },
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         },
         {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
+            "id": 6,
+            "title": "issueTitle5",
+            "author": "88888888",
+            "createAt": "2022-08-01",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         },
         {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
-        }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "open"
-    },
-    {
-      "id": 3,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
-        {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 7,
+            "title": "issueTitle6",
+            "author": "88888888",
+            "createAt": "2022-08-01",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         },
         {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
+            "id": 8,
+            "title": "issueTitle7",
+            "author": "79444040",
+            "createAt": "2022-08-02",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         },
         {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
+            "id": 9,
+            "title": "",
+            "author": "79444040",
+            "createAt": "2022-08-09",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "open"
-    }
-  ]
+    ]
 }
-
-/*
-1 번, 3 번 이슈는 Open 상태, 2 번 이슈는 closed 상태이기 때문에 
-1 번, 3 번 이슈만 리스트에 담겨 Response 된다.
-*/
 ```
 
 ### 닫힌 이슈 리스트 API
 
 #### 닫힌 이슈 리스트 확인 시 Server -> Client Response
 
-> GET `/issues/{status}`
+> GET `api/issues/{status}`
 
 ```json
 {
-  "openIssueCount": "열린 이슈 개수",
-  "closedIssueCount": "닫힌 이슈 개수",
-  "labelCount": "레이블 개수",
-  "milleStoneCount": "마일스톤 개수",
-  "issues": [
-    {
-      "id": 2,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
+    "openIssueCount": 5,
+    "closedIssueCount": 3,
+    "labelCount": 3,
+    "issues": [
         {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 2,
+            "title": "issueTitle2",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 2,
+                    "author": "juni8453",
+                    "image": "Comment image2",
+                    "content": "Comment content2",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         },
         {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
+            "id": 4,
+            "title": "issueContent3",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": " ",
+            "comments": [
+                {
+                    "id": 3,
+                    "author": "juni8453",
+                    "image": "Comment image3",
+                    "content": "Comment content3",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": []
         },
         {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
+            "id": 5,
+            "title": "issueContent4",
+            "author": "88888888",
+            "createAt": "2022-08-01",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "image": "test2"
+                }
+            ]
         }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "closed"
-    }
-  ]
+    ]
 }
-
-/*
-1,2,3 중 닫힌 이슈는 2번이기 때문에 현재 2번만 리스트에 담긴 모습
-*/
 ```
 
 </details>
@@ -291,7 +554,9 @@ List 형태로 각 이슈가 담긴다.
 
 내가 작성한 이슈, 나에게 할당된 이슈, 내가 댓글을 남긴 이슈
 
-클릭하는 필터는 한번에 하나만 할 수 있도록 하고, 검색으로 필터링을 할 때, 여러 조건을 걸 수 있도록 한다.
+
+클릭하는 필터는 한번에 하나만 할 수 있도록 한다. 
+검색으로 필터링을 할 때, 여러 조건을 걸 수 있도록 한다. (각자 Querydsl 공부 후 적용)
 ```
 
 ## 이슈 필터 필요 API
@@ -302,186 +567,587 @@ List 형태로 각 이슈가 담긴다.
 
 ### 내가 작성한 이슈 API
 
-#### 자신이 작성한 이슈 중 닫힌 이슈일 때 Server -> Client Response 여기서 자신이라 함은 작성자 아이디 를 뜻한다.
+#### 자신이 작성한 이슈 중 모든 이슈 조회 Server -> Client Response
+> GET `api/issues/created_by/me
+```json
+{
+    "openIssueCount": 3,
+    "closedIssueCount": 2,
+    "labelCount": 3,
+    "issues": [
+        {
+            "id": 1,
+            "title": "Update Validation Test",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "OPEN",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 4,
+                    "author": "juni8453",
+                    "image": "Comment image4",
+                    "content": "Comment content4",
+                    "createdAt": "2022-08-03"
+                },
+                {
+                    "id": 1,
+                    "author": "juni8453",
+                    "image": "Comment image",
+                    "content": "Comment content",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                },
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "description": "test2",
+                    "backgroundColor": "#234234",
+                    "textColor": "#234234"
+                },
+                {
+                    "id": 3,
+                    "title": "test3",
+                    "description": "test3",
+                    "backgroundColor": "#345345",
+                    "textColor": "#345345"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "image": "test2"
+                },
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "issueTitle2",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 2,
+                    "author": "juni8453",
+                    "image": "Comment image2",
+                    "content": "Comment content2",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "issueContent3",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": " ",
+            "comments": [
+                {
+                    "id": 3,
+                    "author": "juni8453",
+                    "image": "Comment image3",
+                    "content": "Comment content3",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": []
+        },
+        {
+            "id": 8,
+            "title": "issueTitle7",
+            "author": "79444040",
+            "createAt": "2022-08-02",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "title": "",
+            "author": "79444040",
+            "createAt": "2022-08-09",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
+        }
+    ]
+}
+```
 
-> GET `/issues/created_by?status=closed&id=myID`
-> myID: 현재 로그인 되어있는 계정의 아이디
+#### 자신이 작성한 이슈 중 닫힌 이슈일 때 Server -> Client Response
+
+> GET `api/issues/created_by/me?status=close`
 
 ```json
 {
-  "openIssueCount": "열린 이슈 개수",
-  "closedIssueCount": "닫힌 이슈 개수",
-  "labelCount": "레이블 개수",
-  "milleStoneCount": "마일스톤 개수",
-  "issues": [
-    {
-      "id": 2,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
+    "openIssueCount": 3,
+    "closedIssueCount": 2,
+    "labelCount": 3,
+    "issues": [
         {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 2,
+            "title": "issueTitle2",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 2,
+                    "author": "juni8453",
+                    "image": "Comment image2",
+                    "content": "Comment content2",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         },
         {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 4,
+            "title": "issueContent3",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": " ",
+            "comments": [
+                {
+                    "id": 3,
+                    "author": "juni8453",
+                    "image": "Comment image3",
+                    "content": "Comment content3",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": []
         }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
-        },
-        {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
-        }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "closed"
-    }
-  ]
+    ]
 }
 ```
 
 #### 자신이 작성한 이슈 중 열린 이슈일 때 Server -> Client Response
 
-> GET `/issues/created_by?status=open&id=myID`
-> myID: 현재 로그인 되어있는 계정의 아이디
+> GET `/issues/created_by/me?status=open`
 
 ```json
 {
-  "openIssueCount": "열린 이슈 개수",
-  "closedIssueCount": "닫힌 이슈 개수",
-  "labelCount": "레이블 개수",
-  "milleStoneCount": "마일스톤 개수",
-  "labels": [
-    {
-      "id": 1,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
+    "openIssueCount": 3,
+    "closedIssueCount": 2,
+    "labelCount": 3,
+    "issues": [
         {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 1,
+            "title": "Update Validation Test",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "OPEN",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 1,
+                    "author": "juni8453",
+                    "image": "Comment image",
+                    "content": "Comment content",
+                    "createdAt": "2022-08-03"
+                },
+                {
+                    "id": 4,
+                    "author": "juni8453",
+                    "image": "Comment image4",
+                    "content": "Comment content4",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "description": "test2",
+                    "backgroundColor": "#234234",
+                    "textColor": "#234234"
+                },
+                {
+                    "id": 3,
+                    "title": "test3",
+                    "description": "test3",
+                    "backgroundColor": "#345345",
+                    "textColor": "#345345"
+                },
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                },
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "image": "test2"
+                }
+            ]
         },
         {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
+            "id": 8,
+            "title": "issueTitle7",
+            "author": "79444040",
+            "createAt": "2022-08-02",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         },
         {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
+            "id": 9,
+            "title": "",
+            "author": "79444040",
+            "createAt": "2022-08-09",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "open"
-    },
-    {
-      "id": 3,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
-        {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        },
-        {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
-        },
-        {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
-        }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "open"
-    }
-  ]
+    ]
 }
-
 ```
 
 ### 자신에게 할당된 이슈 API
 
+#### 자신에게 할당된 모든 이슈 조회 Server -> Client Response
+
+> GET `/api/issues/assignee_by/me
+```json
+{
+    "openIssueCount": 5,
+    "closedIssueCount": 1,
+    "labelCount": 3,
+    "issues": [
+        {
+            "id": 1,
+            "title": "Update Validation Test",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "OPEN",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 4,
+                    "author": "juni8453",
+                    "image": "Comment image4",
+                    "content": "Comment content4",
+                    "createdAt": "2022-08-03"
+                },
+                {
+                    "id": 1,
+                    "author": "juni8453",
+                    "image": "Comment image",
+                    "content": "Comment content",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "description": "test2",
+                    "backgroundColor": "#234234",
+                    "textColor": "#234234"
+                },
+                {
+                    "id": 3,
+                    "title": "test3",
+                    "description": "test3",
+                    "backgroundColor": "#345345",
+                    "textColor": "#345345"
+                },
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                },
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "image": "test2"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "issueTitle2",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 2,
+                    "author": "juni8453",
+                    "image": "Comment image2",
+                    "content": "Comment content2",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "title": "issueTitle5",
+            "author": "88888888",
+            "createAt": "2022-08-01",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "title": "issueTitle6",
+            "author": "88888888",
+            "createAt": "2022-08-01",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "title": "issueTitle7",
+            "author": "79444040",
+            "createAt": "2022-08-02",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "title": "",
+            "author": "79444040",
+            "createAt": "2022-08-09",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
+        }
+    ]
+}
+```
+
 #### 닫힌 이슈 중 자신에게 할당된 이슈일 때, Server -> Client Response
 
-> GET `/issues/managed_by?status=closed&id=myID`
-> myID: 현재 로그인 되어있는 계정의 아이디
+> GET `api/issues/assignee_by/me?status=close`
 
 ```json
 {
-  "openIssueCount": "열린 이슈 개수",
-  "closedIssueCount": "닫힌 이슈 개수",
-  "labelCount": "레이블 개수",
-  "milleStoneCount": "마일스톤 개수",
-  "issues": [
-    {
-      "id": 2,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
+    "openIssueCount": 5,
+    "closedIssueCount": 1,
+    "labelCount": 3,
+    "issues": [
         {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        },
-        {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 2,
+            "title": "issueTitle2",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 2,
+                    "author": "juni8453",
+                    "image": "Comment image2",
+                    "content": "Comment content2",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
-        },
-        {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
-        }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "closed"
-    }
-  ]
+    ]
 }
 ```
 
@@ -569,134 +1235,251 @@ List 형태로 각 이슈가 담긴다.
 
 ### 내가 댓글을 남긴 이슈 API
 
+####
+내가 댓글을 남긴 모든 이슈 조회 Server -> Client Response
+
+> GET `api/issues/commented_by/me
+```json
+{
+    "openIssueCount": 1,
+    "closedIssueCount": 2,
+    "labelCount": 3,
+    "issues": [
+        {
+            "id": 2,
+            "title": "issueTitle2",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 2,
+                    "author": "juni8453",
+                    "image": "Comment image2",
+                    "content": "Comment content2",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "issueContent3",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": " ",
+            "comments": [
+                {
+                    "id": 3,
+                    "author": "juni8453",
+                    "image": "Comment image3",
+                    "content": "Comment content3",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": []
+        },
+        {
+            "id": 1,
+            "title": "Update Validation Test",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "OPEN",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 1,
+                    "author": "juni8453",
+                    "image": "Comment image",
+                    "content": "Comment content",
+                    "createdAt": "2022-08-03"
+                },
+                {
+                    "id": 4,
+                    "author": "juni8453",
+                    "image": "Comment image4",
+                    "content": "Comment content4",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 3,
+                    "title": "test3",
+                    "description": "test3",
+                    "backgroundColor": "#345345",
+                    "textColor": "#345345"
+                },
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                },
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "description": "test2",
+                    "backgroundColor": "#234234",
+                    "textColor": "#234234"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                },
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "image": "test2"
+                }
+            ]
+        }
+    ]
+}
+```
+
 #### 내가 댓글을 남긴 이슈 중 닫힌 이슈일 때 Server -> Client Response
 
-> GET `/issues/commented_by?status=closed&id=myID`
-> myID: 현재 로그인 되어있는 계정의 아이디
+> GET `api/issues/commented_by/me?status=closed`
 
 ```json
 {
-  "openIssueCount": "열린 이슈 개수",
-  "closedIssueCount": "닫힌 이슈 개수",
-  "labelCount": "레이블 개수",
-  "milleStoneCount": "마일스톤 개수",
-  "issues": [
-    {
-      "id": 2,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
+    "openIssueCount": 1,
+    "closedIssueCount": 2,
+    "labelCount": 3,
+    "issues": [
         {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 2,
+            "title": "issueTitle2",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 2,
+                    "author": "juni8453",
+                    "image": "Comment image2",
+                    "content": "Comment content2",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         },
         {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 4,
+            "title": "issueContent3",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": " ",
+            "comments": [
+                {
+                    "id": 3,
+                    "author": "juni8453",
+                    "image": "Comment image3",
+                    "content": "Comment content3",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": []
         }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
-        },
-        {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
-        }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "closed"
-    }
-  ]
+    ]
 }
 ```
 
 #### 내가 댓글을 남긴 이슈 중 열린 이슈일 때 Server -> Client Response
 
-> GET `/issues/commented_by?status=open&id=myID`
-> myID: 현재 로그인 되어있는 계정의 아이디
+> GET `/api/issues/commented_by/me?status=open`
 
 ```json
 {
-  "openIssueCount": "열린 이슈 개수",
-  "closedIssueCount": "닫힌 이슈 개수",
-  "labelCount": "레이블 개수",
-  "milleStoneCount": "마일스톤 개수",
-  "issues": [
-    {
-      "id": 1,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
+    "openIssueCount": 1,
+    "closedIssueCount": 2,
+    "labelCount": 3,
+    "issues": [
         {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        },
-        {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 1,
+            "title": "Update Validation Test",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "OPEN",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 4,
+                    "author": "juni8453",
+                    "image": "Comment image4",
+                    "content": "Comment content4",
+                    "createdAt": "2022-08-03"
+                },
+                {
+                    "id": 1,
+                    "author": "juni8453",
+                    "image": "Comment image",
+                    "content": "Comment content",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 3,
+                    "title": "test3",
+                    "description": "test3",
+                    "backgroundColor": "#345345",
+                    "textColor": "#345345"
+                },
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "description": "test2",
+                    "backgroundColor": "#234234",
+                    "textColor": "#234234"
+                },
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                },
+                {
+                    "id": 2,
+                    "title": "test2",
+                    "image": "test2"
+                }
+            ]
         }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
-        },
-        {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
-        }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "open"
-    },
-    {
-      "id": 3,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
-        {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        },
-        {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
-        },
-        {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
-        }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "open"
-    }
-  ]
+    ]
 }
 
 ```
@@ -713,199 +1496,253 @@ List 형태로 각 이슈가 담긴다.
 
 ### 제목 검색 API
 
-#### 이슈 제목으로 검색 시 Server -> Client Response
+#### 이슈 제목으로 검색 시 해당하는 모든 이슈 조회 Server -> Client Response
 
-> GET `/issues?title=이슈타이틀`
+> GET `/api/issues?title=이슈타이틀`
+- title 로 검색했을 때
 
 ```json
 {
-  "openIssueCount": "열린 이슈 개수",
-  "closedIssueCount": "닫힌 이슈 개수",
-  "labelCount": "레이블 개수",
-  "milleStoneCount": "마일스톤 개수",
-  "issues": [
-    {
-      "id": 1,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
+    "openIssueCount": 3,
+    "closedIssueCount": 1,
+    "labelCount": 3,
+    "issues": [
         {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 2,
+            "title": "issueTitle2",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 2,
+                    "author": "juni8453",
+                    "image": "Comment image2",
+                    "content": "Comment content2",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         },
         {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
+            "id": 6,
+            "title": "issueTitle5",
+            "author": "88888888",
+            "createAt": "2022-08-01",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         },
         {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
+            "id": 7,
+            "title": "issueTitle6",
+            "author": "88888888",
+            "createAt": "2022-08-01",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "title": "issueTitle7",
+            "author": "79444040",
+            "createAt": "2022-08-02",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "open"
-    }
-  ]
+    ]
 }
 ```
 
-#### 닫힌 이슈 제목으로 검색 시 Server -> Client Response
+#### 이슈 제목으로 검색 시 모든 닫힌 이슈 조회 Server -> Client Response
 
-> GET `/issues?title=이슈타이틀&status=closed`
+> GET `api/issues?title=이슈타이틀&status=close`
 
 ```json
 {
-  "openIssueCount": "열린 이슈 개수",
-  "closedIssueCount": "닫힌 이슈 개수",
-  "labelCount": "레이블 개수",
-  "milleStoneCount": "마일스톤 개수",
-  "issues": [
-    {
-      "id": 2,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
+    "openIssueCount": 3,
+    "closedIssueCount": 1,
+    "labelCount": 3,
+    "issues": [
         {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        },
-        {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 2,
+            "title": "issueTitle2",
+            "author": "79444040",
+            "createAt": "2022-07-28",
+            "issueStatus": "CLOSE",
+            "milestoneTitle": "마일스톤 타이틀\n",
+            "comments": [
+                {
+                    "id": 2,
+                    "author": "juni8453",
+                    "image": "Comment image2",
+                    "content": "Comment content2",
+                    "createdAt": "2022-08-03"
+                }
+            ],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
-        },
-        {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
-        }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "closed"
-    }
-  ]
+    ]
 }
 ```
 
-#### 열린 이슈 제목으로 검색 시 Server -> Client Response
+#### 이슈 제목으로 검색 시 모든 열린 이슈 조회 Server -> Client Response
 
-> GET `/issues?title=이슈타이틀&status=open`
+> GET `api/issues?title=이슈타이틀&status=open`
 
 ```json
 {
-  "openIssueCount": "열린 이슈 개수",
-  "closedIssueCount": "닫힌 이슈 개수",
-  "labelCount": "레이블 개수",
-  "milleStoneCount": "마일스톤 개수",
-  "issues": [
-    {
-      "id": 3,
-      "title": "이슈 타이틀",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd HH:MM:ss",
-      "labels": [
+    "openIssueCount": 3,
+    "closedIssueCount": 1,
+    "labelCount": 3,
+    "issues": [
         {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 6,
+            "title": "issueTitle5",
+            "author": "88888888",
+            "createAt": "2022-08-01",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         },
         {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
+            "id": 7,
+            "title": "issueTitle6",
+            "author": "88888888",
+            "createAt": "2022-08-01",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         },
         {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
+            "id": 8,
+            "title": "issueTitle7",
+            "author": "79444040",
+            "createAt": "2022-08-02",
+            "issueStatus": "OPEN",
+            "milestoneTitle": " ",
+            "comments": [],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "description": "test",
+                    "backgroundColor": "#123123",
+                    "textColor": "#123123"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "test",
+                    "image": "test"
+                }
+            ]
         }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "open"
-    }
-  ]
+    ]
 }
 ```
 
 </details>
 
-<details>
-<summary>📌이슈 목록 API</summary>
-
-> Server -> Client 로 Response 하는 JSON 데이터는 위와 동일하다.
-
-- 담당자로 조회 API
-
-1. 닫힌 이슈 API
-
-> GET `/issues?menager=담담자아이디&status=closed`
-
-2. 열린 이슈 API
-
-> GET `/issues?menager=담담자아이디&status=open`
-
-- 레이블로 조회 API
-
-1. 닫힌 이슈 API
-
-> GET `/issues?label=레이블이름&status=closed`
-
-2. 열린 이슈 API
-
-> GET `/issues?label=레이블이름&status=open`
-
-- 마일스톤으로 조회 API
-
-1. 닫힌 이슈 API
-
-> GET `/issues?millstone=마일스톤이름&status=closed`
-
-2. 열린 이슈 API
-
-> GET `/issues?millstone=마일스톤이름&status=open`
-
-- 작성자로 조회 API
-
-1. 닫힌 이슈 API
-
-> GET `/issues?writer=작성자이름&status=closed`
-
-2. 열린 이슈 API
-
-> GET `/issues?writer=작성자이름&status=open`
-
-</details>
-
+---
+- 시간 관계상 보류된 API
 <details>
 <summary>📌이슈 탭 API</summary>
 
@@ -982,6 +1819,7 @@ List 형태로 각 이슈가 담긴다.
 ```
 
 </details>
+---
 
 <details>
 <summary>📌새로운 이슈 작성 API</summary>
@@ -994,37 +1832,19 @@ List 형태로 각 이슈가 담긴다.
 
 #### 이슈 작성 시 Client -> Server Request
 
-> POST `/issues/write`
+> POST `api/issues`
 
 ```json
 {
-  "id": 1,
-  "title": "이슈 제목",
-  "issueContent": "이슈 내용",
-  "createdAt": "yyyy-mm-dd HH:MM:ss",
-  "author": "작성자 아이디",
-  "files": [
-    {
-      //"파일과 관련된 Key, Value"
-    }
-  ],
-  "assignees": [
-    {
-      "id": 1
-    },
-    {
-      "id": 2
-    }
-  ],
-  "labels": [
-    {
-      "id": 1
-    },
-    {
-      "id": 2
-    }
-  ],
-  "mileStoneId": 1
+    "title": "Issue Title",
+    "content": "Issue Content",
+    "assigneeIds" : [
+        1
+    ],
+    "labelIds": [
+        1
+    ],
+    "milestoneId": 1
 }
 ```
 
@@ -1044,56 +1864,68 @@ List 형태로 각 이슈가 담긴다.
 
 #### 이슈 상세 페이지 접속 시, Server -> Client Response
 
-> GET `/issues/{id}`
+> GET `api/issues/{id}`
 
 ```json
 {
-  "id": 1,
-  "title": "이슈 타이틀",
-  "status": "open",
-  "author": "작성자 이름",
-  "createdAt": "yyyy-MM-dd HH:mm:ss",
-  "commentCount": 1,
-  "comments" : [
-    {
-      "id" : 1,
-      "author" : "작성자 이름",
-      "image" : "작성자 이미지",
-      "content" : "설명",
-      "createdAt": "yyyy-MM-dd HH:mm:ss"
-    },
-    {
-      "id" : 2,
-      "author" : "작성자 이름",
-      "image" : "작성자 이미지",
-      "content" : "설명",
-      "createdAt": "yyyy-MM-dd HH:mm:ss"
-    }
-  ],
-  "assignees": [
-    {
-      "id": 1,
-      "title": "담당자 이름",
-      "image": "담당자 사진"
-    },
-    {
-      "id": 2,
-      "title": "담당자 이름",
-      "image": "담당자 사진"
-    }
-  ],
-  "labels": [
-    {
-      "id": 1,
-      "title": "레이블 이름"
-    },
-    {
-      "id": 2,
-      "title": "레이블 이름"
-    }
-  ],
-  "mileStoneTitle": "마일스톤 이름",
-  "mileStoneDescription": "마일스톤 설명"
+ {
+    "id": 1,
+    "title": "Update Validation Test",
+    "author": "79444040",
+    "createAt": "2022-07-28",
+    "issueStatus": "OPEN",
+    "milestoneTitle": "마일스톤 타이틀\n",
+    "comments": [
+        {
+            "id": 4,
+            "author": "juni8453",
+            "image": "Comment image4",
+            "content": "Comment content4",
+            "createdAt": "2022-08-03"
+        },
+        {
+            "id": 1,
+            "author": "juni8453",
+            "image": "Comment image",
+            "content": "Comment content",
+            "createdAt": "2022-08-03"
+        }
+    ],
+    "labels": [
+        {
+            "id": 2,
+            "title": "test2",
+            "description": "test2",
+            "backgroundColor": "#234234",
+            "textColor": "#234234"
+        },
+        {
+            "id": 3,
+            "title": "test3",
+            "description": "test3",
+            "backgroundColor": "#345345",
+            "textColor": "#345345"
+        },
+        {
+            "id": 1,
+            "title": "test",
+            "description": "test",
+            "backgroundColor": "#123123",
+            "textColor": "#123123"
+        }
+    ],
+    "assignees": [
+        {
+            "id": 1,
+            "title": "test",
+            "image": "test"
+        },
+        {
+            "id": 2,
+            "title": "test2",
+            "image": "test2"
+        }
+    ]
 }
 
 /*
@@ -1105,11 +1937,10 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 제목 편집 시 Client -> Server Request
 
-> PATCH `/issues/{id}`
+> PATCH `api/issues/{id}`
 
 ```json
 {
-  "id": 1,
   "title": "변경할 제목"
 }
 ```
@@ -1118,42 +1949,25 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 코멘트 작성 시 Client -> Server Request
 
-> POST `/issues/{id}/comments`
+> POST `api/comments`
 
 ```json
-[
-  {
-    "author": "작성자 아이디",
-    "content": "코멘트 내용",
-    "createAt": "yyyy-mm-dd HH:MM:ss",
-    "files": [
-      {
-        //"파일과 관련된 Key, Value"
-      }
-    ]
-  }
-]
+{
+  "issueId": 1,
+  "content": "댓글 내용"
+}
 ```
 
 ### 코멘트 편집 API
 
 #### 코멘트 편집 시 Client -> Server Request
 
-> PATCH `/issues/{id}/comments`
+> POST `api/comments/{id}`
 
 ```json
-[
-  {
-    "author": "작성자 아이디",
-    "content": "코멘트 내용",
-    "createAt": "yyyy-mm-dd HH:MM:ss",
-    "files": [
-      {
-        //"파일과 관련된 Key, Value"
-      }
-    ]
-  }
-]
+{
+  "content": "수정할 댓글 내용"
+}
 ```
 
 </details>
@@ -1172,34 +1986,34 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 레이블 목록에 접속했을 때, Server -> Client Response
 
-> GET `/labels`
+> GET `api/labels`
 
 ```json
 {
-  "labelCount": 3,
-  "labels": [
-    {
-      "id": 1,
-      "title": "레이블 제목",
-      "description": "레이블 설명",
-      "backgroundColor": "배경색",
-      "textColor": "글자색"
-    },
-    {
-      "id": 2,
-      "title": "레이블 제목",
-      "description": "레이블 설명",
-      "backgroundColor": "배경색",
-      "textColor": "글자색"
-    },
-    {
-      "id": 3,
-      "title": "레이블 제목",
-      "description": "레이블 설명",
-      "backgroundColor": "배경색",
-      "textColor": "글자색"
-    }
-  ]
+    "labelCount": 3,
+    "labels": [
+        {
+            "id": 1,
+            "title": "test",
+            "description": "test",
+            "backgroundColor": "#123123",
+            "textColor": "#123123"
+        },
+        {
+            "id": 2,
+            "title": "test2",
+            "description": "test2",
+            "backgroundColor": "#234234",
+            "textColor": "#234234"
+        },
+        {
+            "id": 3,
+            "title": "test3",
+            "description": "test3",
+            "backgroundColor": "#345345",
+            "textColor": "#345345"
+        }
+    ]
 }
 ```
 
@@ -1222,7 +2036,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 레이블 편집 시 Client -> Server Request
 
-> PATCH `/labels/{id}`
+> POST `api/labels/{id}`
 
 ```json
 {
@@ -1237,7 +2051,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 레이블 삭제 시 Client -> Server Request
 
-> DELETE `/labels/{id}`
+> DELETE `api/labels/{id}`
 
 ```json
 {
@@ -1261,31 +2075,31 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 마일스톤 목록 접속 시 Server -> Client Response
 
-> GET `/milestones`
+> GET `api/milestones`
 
 ```json
 {
-  "allMilestonesCount": 2,
-  "openMilestonesCount": 2,
-  "closedMilestonesCount": 0,
-  "milestones": [
-    {
-      "id": 1,
-      "title": "마일스톤 제목",
-      "startDate": "yyyy-MM-dd HH:mm:ss",
-      "endDate": "yyyy-MM-dd HH:mm:ss",
-      "description": "마일스톤 설명",
-      "milestoneStatus": "OPEN"
-    },
-    {
-      "id": 2,
-      "title": "마일스톤 제목",
-      "startDate": "yyyy-MM-dd HH:mm:ss",
-      "endDate": "yyyy-MM-dd HH:mm:ss",
-      "description": "마일스톤 설명",
-      "milestoneStatus": "OPEN"
-    },
-  ]
+    "allMilestoneCount": 2,
+    "openMilestoneCount": 2,
+    "closeMilestoneCount": 0,
+    "milestones": [
+        {
+            "id": 1,
+            "title": "마일스톤 타이틀\n",
+            "startDate": "2022-07-30",
+            "endDate": "2022-07-31",
+            "description": "마일스톤 설명",
+            "milestoneStatus": "OPEN"
+        },
+        {
+            "id": 2,
+            "title": "마일스톤 제목",
+            "startDate": "2022-08-02",
+            "endDate": "2022-08-09",
+            "description": "마일스톤 설명",
+            "milestoneStatus": "OPEN"
+        }
+    ]
 }
 ```
 
@@ -1293,29 +2107,30 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 마일스톤 추가 시 Client -> Server Request
 
-> POST `/milestones`
+> POST `api/milestones`
 
 ```json
 {
-  "title": "마일스톤 제목",
-  "startDate": "yyyy-MM-dd HH:mm:ss",
-  "endDate": "yyyy-MM-dd HH:mm:ss",
-  "description": "마일스톤 설명"
+  "title": "[BE] New Week 1",
+  "dueDate": "2022-07-20",
+  "updatedAt": "2022-07-11",
+  "description": 'Make API',
 }
+
 ```
 
 ### 마일스톤 편집 API
 
 #### 마일스톤 편집 시 Client -> Server Request
 
-> POST `/milestones/{id}`
+> POST `api/milestones/{id}`
 
 ```json
 {
-  "title": "마일스톤 제목",
-  "startDate": "yyyy-MM-dd HH:mm:ss",
-  "endDate": "yyyy-MM-dd HH:mm:ss",
-  "description": "마일스톤 설명"
+  "title": "[BE] New Week 1",
+  "dueDate": "2022-07-20",
+  "updatedAt": "2022-07-11",
+  "description": 'Make API',
 }
 ```
 
@@ -1323,7 +2138,7 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 마일스톤 삭제 시 Client -> Server Request
 
-> DELETE `/milestones/{id}`
+> DELETE `api/milestones/{id}`
 
 ```json
 {
@@ -1344,22 +2159,22 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 #### 담당자 목록 (+ 버튼 클릭) 클릭 시, Sever -> Client Response
 
-> GET `/assignees`
+> GET `api/assignees`
 
 ```json
 {
-  "assignees": [
-    {
-      "id": 1,
-      "title": "담당자 이름",
-      "image": "담당자 프로필 이미지"
-    },
-    {
-      "id": 2,
-      "title": "담당자 이름",
-      "image": "담당자 프로필 이미지"
-    }
-  ]
+    "assignees": [
+        {
+            "id": 1,
+            "title": "test",
+            "image": "test"
+        },
+        {
+            "id": 2,
+            "title": "test2",
+            "image": "test2"
+        }
+    ]
 }
 
 /*
