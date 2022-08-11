@@ -2087,10 +2087,12 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
         {
             "id": 1,
             "title": "마일스톤 타이틀\n",
-            "startDate": "2022-07-30",
-            "endDate": "2022-07-31",
+            "updatedAt": "2022-07-30",
+            "dueDate": "2022-07-31",
             "description": "마일스톤 설명",
-            "milestoneStatus": "OPEN"
+            "milestoneStatus": "open"
+            "openIssueCount": 1,
+            "closedIssueCount": 1,
         },
         {
             "id": 2,
@@ -2098,7 +2100,9 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
             "startDate": "2022-08-02",
             "endDate": "2022-08-09",
             "description": "마일스톤 설명",
-            "milestoneStatus": "OPEN"
+            "milestoneStatus": "open",
+            "openIssueCount": 1,
+            "closedIssueCount": 1,
         }
     ]
 }
