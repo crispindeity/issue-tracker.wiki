@@ -64,7 +64,7 @@
             "title": "Update Validation Test",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -123,7 +123,7 @@
             "title": "issueTitle2",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -148,7 +148,7 @@
             "title": "issueContent3",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": " ",
             "comments": [
                 {
@@ -167,7 +167,7 @@
             "title": "issueContent4",
             "author": "000000",
             "createAt": "2022-08-01",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [],
@@ -184,7 +184,7 @@
             "title": "issueTitle5",
             "author": "000000",
             "createAt": "2022-08-01",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -209,7 +209,7 @@
             "title": "issueTitle6",
             "author": "000000",
             "createAt": "2022-08-01",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -234,7 +234,7 @@
             "title": "issueTitle7",
             "author": "000000",
             "createAt": "2022-08-02",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -259,7 +259,7 @@
             "title": "",
             "author": "000000",
             "createAt": "2022-08-09",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -309,7 +309,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "Update Validation Test",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -368,7 +368,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle5",
             "author": "000000",
             "createAt": "2022-08-01",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -393,7 +393,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle6",
             "author": "000000",
             "createAt": "2022-08-01",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -418,7 +418,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle7",
             "author": "000000",
             "createAt": "2022-08-02",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -443,7 +443,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "",
             "author": "000000",
             "createAt": "2022-08-09",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -484,7 +484,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle2",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -509,7 +509,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueContent3",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": " ",
             "comments": [
                 {
@@ -528,7 +528,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueContent4",
             "author": "000000",
             "createAt": "2022-08-01",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [],
@@ -580,7 +580,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "Update Validation Test",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -639,7 +639,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle2",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -664,7 +664,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueContent3",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": " ",
             "comments": [
                 {
@@ -683,7 +683,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle7",
             "author": "000000",
             "createAt": "2022-08-02",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -708,7 +708,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "",
             "author": "000000",
             "createAt": "2022-08-09",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -747,7 +747,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle2",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -772,7 +772,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueContent3",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": " ",
             "comments": [
                 {
@@ -805,7 +805,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "Update Validation Test",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -864,7 +864,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle7",
             "author": "000000",
             "createAt": "2022-08-02",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -889,7 +889,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "",
             "author": "000000",
             "createAt": "2022-08-09",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -929,7 +929,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "Update Validation Test",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -988,7 +988,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle2",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -1013,7 +1013,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle5",
             "author": "000000",
             "createAt": "2022-08-01",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -1038,7 +1038,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle6",
             "author": "000000",
             "createAt": "2022-08-01",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -1063,7 +1063,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle7",
             "author": "000000",
             "createAt": "2022-08-02",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -1088,7 +1088,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "",
             "author": "000000",
             "createAt": "2022-08-09",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -1127,7 +1127,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle2",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -1250,7 +1250,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle2",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -1275,7 +1275,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueContent3",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": " ",
             "comments": [
                 {
@@ -1294,7 +1294,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "Update Validation Test",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -1367,7 +1367,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle2",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -1392,7 +1392,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueContent3",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": " ",
             "comments": [
                 {
@@ -1425,7 +1425,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "Update Validation Test",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -1512,7 +1512,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle2",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -1537,7 +1537,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle5",
             "author": "000000",
             "createAt": "2022-08-01",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -1562,7 +1562,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle6",
             "author": "000000",
             "createAt": "2022-08-01",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -1587,7 +1587,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle7",
             "author": "000000",
             "createAt": "2022-08-02",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -1626,7 +1626,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle2",
             "author": "000000",
             "createAt": "2022-07-28",
-            "issueStatus": "CLOSE",
+            "issueStatus": "closed",
             "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
@@ -1665,7 +1665,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle5",
             "author": "000000",
             "createAt": "2022-08-01",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -1690,7 +1690,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle6",
             "author": "000000",
             "createAt": "2022-08-01",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -1715,7 +1715,7 @@ List 형태로 각 이슈가 담긴다.
             "title": "issueTitle7",
             "author": "000000",
             "createAt": "2022-08-02",
-            "issueStatus": "OPEN",
+            "issueStatus": "open",
             "milestoneTitle": " ",
             "comments": [],
             "labels": [
@@ -1874,7 +1874,7 @@ List 형태로 각 이슈가 담긴다.
     "title": "Update Validation Test",
     "author": "000000",
     "createAt": "2022-07-28",
-    "issueStatus": "OPEN",
+    "issueStatus": "open",
     "milestoneTitle": "마일스톤 타이틀\n",
     "comments": [
         {
