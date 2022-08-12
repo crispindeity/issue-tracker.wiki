@@ -1922,6 +1922,7 @@ List 형태로 각 이슈가 담긴다.
     "title": "Update Validation Test",
     "content": "Issue content",
     "author": "000000",
+    "commentCount": 2,
     "createdAt": "2022-07-28",
     "issueStatus": "open",
     "milestoneTitle": "마일스톤 타이틀\n",
