@@ -55,235 +55,329 @@
 
 ```json
 {
-    "openIssueCount": 5,
+    "openIssueCount": 6,
     "closedIssueCount": 3,
-    "labelCount": 3,
     "issues": [
         {
             "id": 1,
-            "title": "Update Validation Test",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
+            "title": "검봉 이슈1",
+            "author": "78953393",
+            "commentCount": 1,
+            "content": "검봉 이슈 내용1",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": "마일스톤 타이틀\n",
-            "comments": [
-                {
-                    "id": 4,
-                    "author": "juni8453",
-                    "image": "Comment image4",
-                    "content": "Comment content4",
-                    "createdAt": "2022-08-03"
-                },
+            "milestones": [
                 {
                     "id": 1,
-                    "author": "juni8453",
-                    "image": "Comment image",
-                    "content": "Comment content",
-                    "createdAt": "2022-08-03"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
+            "comments": [
+                {
+                    "id": 1,
+                    "author": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4",
+                    "content": "안녕하세요 검봉 입니다. 테스트용 댓글 입니다1.",
+                    "createdAt": "2022-08-17"
                 }
             ],
             "labels": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
-                },
-                {
-                    "id": 3,
-                    "title": "test3",
-                    "description": "test3",
-                    "backgroundColor": "#345345",
-                    "textColor": "#345345"
-                },
-                {
                     "id": 2,
-                    "title": "test2",
-                    "description": "test2",
-                    "backgroundColor": "#234234",
-                    "textColor": "#234234"
+                    "title": "🎨 Design",
+                    "description": "Styling",
+                    "backgroundColor": "#FEF2C0",
+                    "textColor": "#0A071B"
+                },
+                {
+                    "id": 1,
+                    "title": "✨ Feature",
+                    "description": "New features",
+                    "backgroundColor": "#a2eeef",
+                    "textColor": "#0A071B"
                 }
             ],
             "assignees": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "image": "test"
-                },
-                {
-                    "id": 2,
-                    "title": "test2",
-                    "image": "test2"
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
                 }
             ]
         },
         {
             "id": 2,
-            "title": "issueTitle2",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
-            "issueStatus": "closed",
-            "milestoneTitle": "마일스톤 타이틀\n",
+            "title": "검봉 이슈2",
+            "author": "78953393",
+            "commentCount": 1,
+            "content": "검봉 이슈 내용2",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
             "comments": [
                 {
                     "id": 2,
-                    "author": "juni8453",
-                    "image": "Comment image2",
-                    "content": "Comment content2",
-                    "createdAt": "2022-08-03"
+                    "author": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4",
+                    "content": "안녕하세요 검봉 입니다. 테스트용 댓글 입니다2.",
+                    "createdAt": "2022-08-17"
                 }
             ],
-            "labels": [],
+            "labels": [
+                {
+                    "id": 3,
+                    "title": "🧊 EPIC",
+                    "description": "The largest unit of work",
+                    "backgroundColor": "#23026B",
+                    "textColor": "#FEFEFE"
+                }
+            ],
             "assignees": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "검봉 이슈3",
+            "author": "78953393",
+            "commentCount": 0,
+            "content": "검봉 이슈 내용3",
+            "createdAt": "2022-08-17",
+            "issueStatus": "closed",
+            "milestones": [],
+            "comments": [],
+            "labels": [
+                {
+                    "id": 4,
+                    "title": "🔨 Refactor",
+                    "description": "Code refactoring",
+                    "backgroundColor": "#f29a4e",
+                    "textColor": "#0A071B"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
                 }
             ]
         },
         {
             "id": 4,
-            "title": "issueContent3",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
-            "issueStatus": "closed",
-            "milestoneTitle": " ",
+            "title": "밀리 이슈 1",
+            "author": "85419343",
+            "commentCount": 1,
+            "content": "밀리 이슈 내용1",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 2,
+                    "title": "[FE] Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Common Components",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 2,
+                    "closeIssueCount": 0
+                }
+            ],
             "comments": [
                 {
                     "id": 3,
-                    "author": "juni8453",
-                    "image": "Comment image3",
-                    "content": "Comment content3",
-                    "createdAt": "2022-08-03"
+                    "author": "jaypedia",
+                    "image": "https://avatars.githubusercontent.com/u/85419343?v=4",
+                    "content": "안녕하세요 밀리 입니다. 테스트용 댓글 입니다1.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 5,
+                    "title": "✅ Test",
+                    "description": "Testing(storybook, jest...)",
+                    "backgroundColor": "#ccffc4",
+                    "textColor": "#0A071B"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "title": "밀리 이슈 2",
+            "author": "85419343",
+            "commentCount": 2,
+            "content": "밀리 이슈 내용2",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 2,
+                    "title": "[FE] Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Common Components",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 2,
+                    "closeIssueCount": 0
+                }
+            ],
+            "comments": [
+                {
+                    "id": 5,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
+                },
+                {
+                    "id": 4,
+                    "author": "jaypedia",
+                    "image": "https://avatars.githubusercontent.com/u/85419343?v=4",
+                    "content": "안녕하세요 밀리 입니다. 테스트용 댓글 입니다2.",
+                    "createdAt": "2022-08-17"
                 }
             ],
             "labels": [],
             "assignees": []
         },
         {
-            "id": 5,
-            "title": "issueContent4",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-01",
+            "id": 6,
+            "title": "밀리 이슈 3",
+            "author": "85419343",
+            "commentCount": 1,
+            "content": "밀리 이슈 내용3",
+            "createdAt": "2022-08-17",
             "issueStatus": "closed",
-            "milestoneTitle": " ",
-            "comments": [],
+            "milestones": [],
+            "comments": [
+                {
+                    "id": 6,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [],
+            "assignees": []
+        },
+        {
+            "id": 7,
+            "title": "타니 이슈 1",
+            "author": "79444040",
+            "commentCount": 1,
+            "content": "타니 이슈 내용1",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
+            "comments": [
+                {
+                    "id": 7,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
             "labels": [],
             "assignees": [
                 {
                     "id": 2,
-                    "title": "test2",
-                    "image": "test2"
-                }
-            ]
-        },
-        {
-            "id": 6,
-            "title": "issueTitle5",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-01",
-            "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
-                }
-            ],
-            "assignees": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
-                }
-            ]
-        },
-        {
-            "id": 7,
-            "title": "issueTitle6",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-01",
-            "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
-                }
-            ],
-            "assignees": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         },
         {
             "id": 8,
-            "title": "issueTitle7",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-02",
-            "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
+            "title": "타니 이슈2",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용2",
+            "createdAt": "2022-08-17",
+            "issueStatus": "closed",
+            "milestones": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
+            "comments": [],
+            "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         },
         {
             "id": 9,
-            "title": "",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-09",
+            "title": "타니 이슈3",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용3",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
+            "milestones": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
+            "comments": [],
+            "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         }
@@ -308,171 +402,252 @@ List 형태로 각 이슈가 담긴다.
 
 ```json
 {
-    "openIssueCount": 5,
+    "openIssueCount": 6,
     "closedIssueCount": 3,
-    "labelCount": 3,
     "issues": [
         {
             "id": 1,
-            "title": "Update Validation Test",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
+            "title": "검봉 이슈1",
+            "author": "78953393",
+            "commentCount": 1,
+            "content": "검봉 이슈 내용1",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": "마일스톤 타이틀\n",
+            "milestones": [
+                {
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
             "comments": [
                 {
-                    "id": 4,
-                    "author": "juni8453",
-                    "image": "Comment image4",
-                    "content": "Comment content4",
-                    "createdAt": "2022-08-03"
+                    "id": 1,
+                    "author": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4",
+                    "content": "안녕하세요 검봉 입니다. 테스트용 댓글 입니다1.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 2,
+                    "title": "🎨 Design",
+                    "description": "Styling",
+                    "backgroundColor": "#FEF2C0",
+                    "textColor": "#0A071B"
                 },
                 {
                     "id": 1,
-                    "author": "juni8453",
-                    "image": "Comment image",
-                    "content": "Comment content",
-                    "createdAt": "2022-08-03"
+                    "title": "✨ Feature",
+                    "description": "New features",
+                    "backgroundColor": "#a2eeef",
+                    "textColor": "#0A071B"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "검봉 이슈2",
+            "author": "78953393",
+            "commentCount": 1,
+            "content": "검봉 이슈 내용2",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
+            "comments": [
+                {
+                    "id": 2,
+                    "author": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4",
+                    "content": "안녕하세요 검봉 입니다. 테스트용 댓글 입니다2.",
+                    "createdAt": "2022-08-17"
                 }
             ],
             "labels": [
                 {
                     "id": 3,
-                    "title": "test3",
-                    "description": "test3",
-                    "backgroundColor": "#345345",
-                    "textColor": "#345345"
-                },
-                {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
-                },
-                {
-                    "id": 2,
-                    "title": "test2",
-                    "description": "test2",
-                    "backgroundColor": "#234234",
-                    "textColor": "#234234"
+                    "title": "🧊 EPIC",
+                    "description": "The largest unit of work",
+                    "backgroundColor": "#23026B",
+                    "textColor": "#FEFEFE"
                 }
             ],
             "assignees": [
                 {
-                    "id": 2,
-                    "title": "test2",
-                    "image": "test2"
-                },
-                {
                     "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
                 }
             ]
         },
         {
-            "id": 6,
-            "title": "issueTitle5",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-01",
+            "id": 4,
+            "title": "밀리 이슈 1",
+            "author": "85419343",
+            "commentCount": 1,
+            "content": "밀리 이슈 내용1",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
+            "milestones": [
+                {
+                    "id": 2,
+                    "title": "[FE] Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Common Components",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 2,
+                    "closeIssueCount": 0
+                }
+            ],
+            "comments": [
+                {
+                    "id": 3,
+                    "author": "jaypedia",
+                    "image": "https://avatars.githubusercontent.com/u/85419343?v=4",
+                    "content": "안녕하세요 밀리 입니다. 테스트용 댓글 입니다1.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
             "labels": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "id": 5,
+                    "title": "✅ Test",
+                    "description": "Testing(storybook, jest...)",
+                    "backgroundColor": "#ccffc4",
+                    "textColor": "#0A071B"
                 }
             ],
             "assignees": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
                 }
             ]
+        },
+        {
+            "id": 5,
+            "title": "밀리 이슈 2",
+            "author": "85419343",
+            "commentCount": 2,
+            "content": "밀리 이슈 내용2",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 2,
+                    "title": "[FE] Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Common Components",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 2,
+                    "closeIssueCount": 0
+                }
+            ],
+            "comments": [
+                {
+                    "id": 5,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
+                },
+                {
+                    "id": 4,
+                    "author": "jaypedia",
+                    "image": "https://avatars.githubusercontent.com/u/85419343?v=4",
+                    "content": "안녕하세요 밀리 입니다. 테스트용 댓글 입니다2.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [],
+            "assignees": []
         },
         {
             "id": 7,
-            "title": "issueTitle6",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-01",
+            "title": "타니 이슈 1",
+            "author": "79444040",
+            "commentCount": 1,
+            "content": "타니 이슈 내용1",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
+            "milestones": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
-            "assignees": [
+            "comments": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
-                }
-            ]
-        },
-        {
-            "id": 8,
-            "title": "issueTitle7",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-02",
-            "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "id": 7,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
                 }
             ],
+            "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         },
         {
             "id": 9,
-            "title": "",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-09",
+            "title": "타니 이슈3",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용3",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
+            "milestones": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
+            "comments": [],
+            "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         }
@@ -488,71 +663,83 @@ List 형태로 각 이슈가 담긴다.
 
 ```json
 {
-    "openIssueCount": 5,
+    "openIssueCount": 6,
     "closedIssueCount": 3,
-    "labelCount": 3,
     "issues": [
         {
-            "id": 2,
-            "title": "issueTitle2",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
+            "id": 3,
+            "title": "검봉 이슈3",
+            "author": "78953393",
+            "commentCount": 0,
+            "content": "검봉 이슈 내용3",
+            "createdAt": "2022-08-17",
             "issueStatus": "closed",
-            "milestoneTitle": "마일스톤 타이틀\n",
-            "comments": [
+            "milestones": [],
+            "comments": [],
+            "labels": [
                 {
-                    "id": 2,
-                    "author": "juni8453",
-                    "image": "Comment image2",
-                    "content": "Comment content2",
-                    "createdAt": "2022-08-03"
+                    "id": 4,
+                    "title": "🔨 Refactor",
+                    "description": "Code refactoring",
+                    "backgroundColor": "#f29a4e",
+                    "textColor": "#0A071B"
                 }
             ],
-            "labels": [],
             "assignees": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
                 }
             ]
         },
         {
-            "id": 4,
-            "title": "issueContent3",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
+            "id": 6,
+            "title": "밀리 이슈 3",
+            "author": "85419343",
+            "commentCount": 1,
+            "content": "밀리 이슈 내용3",
+            "createdAt": "2022-08-17",
             "issueStatus": "closed",
-            "milestoneTitle": " ",
+            "milestones": [],
             "comments": [
                 {
-                    "id": 3,
-                    "author": "juni8453",
-                    "image": "Comment image3",
-                    "content": "Comment content3",
-                    "createdAt": "2022-08-03"
+                    "id": 6,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
                 }
             ],
             "labels": [],
             "assignees": []
         },
         {
-            "id": 5,
-            "title": "issueContent4",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-01",
+            "id": 8,
+            "title": "타니 이슈2",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용2",
+            "createdAt": "2022-08-17",
             "issueStatus": "closed",
-            "milestoneTitle": " ",
+            "milestones": [
+                {
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
             "comments": [],
             "labels": [],
             "assignees": [
                 {
                     "id": 2,
-                    "title": "test2",
-                    "image": "test2"
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         }
@@ -581,171 +768,108 @@ List 형태로 각 이슈가 담긴다.
 - 자신에게 할당된 이슈 API
 - 내가 댓글을 남긴 이슈 API
 
-### 내가 작성한 이슈 API
+### 내가 작성한 이슈 API 
 
 #### 자신이 작성한 이슈 중 모든 이슈 조회 Server -> Client Response
+
 > GET `api/issues/created_by/me
 ```json
 {
-    "openIssueCount": 3,
-    "closedIssueCount": 2,
-    "labelCount": 3,
+    "openIssueCount": 2,
+    "closedIssueCount": 1,
     "issues": [
         {
-            "id": 1,
-            "title": "Update Validation Test",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
+            "id": 7,
+            "title": "타니 이슈 1",
+            "author": "79444040",
+            "commentCount": 1,
+            "content": "타니 이슈 내용1",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": "마일스톤 타이틀\n",
-            "comments": [
-                {
-                    "id": 4,
-                    "author": "juni8453",
-                    "image": "Comment image4",
-                    "content": "Comment content4",
-                    "createdAt": "2022-08-03"
-                },
+            "milestones": [
                 {
                     "id": 1,
-                    "author": "juni8453",
-                    "image": "Comment image",
-                    "content": "Comment content",
-                    "createdAt": "2022-08-03"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
-            "labels": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
-                },
-                {
-                    "id": 2,
-                    "title": "test2",
-                    "description": "test2",
-                    "backgroundColor": "#234234",
-                    "textColor": "#234234"
-                },
-                {
-                    "id": 3,
-                    "title": "test3",
-                    "description": "test3",
-                    "backgroundColor": "#345345",
-                    "textColor": "#345345"
-                }
-            ],
-            "assignees": [
-                {
-                    "id": 2,
-                    "title": "test2",
-                    "image": "test2"
-                },
-                {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
-                }
-            ]
-        },
-        {
-            "id": 2,
-            "title": "issueTitle2",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
-            "issueStatus": "closed",
-            "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
-                    "id": 2,
-                    "author": "juni8453",
-                    "image": "Comment image2",
-                    "content": "Comment content2",
-                    "createdAt": "2022-08-03"
+                    "id": 7,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
                 }
             ],
             "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
-        },
-        {
-            "id": 4,
-            "title": "issueContent3",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
-            "issueStatus": "closed",
-            "milestoneTitle": " ",
-            "comments": [
-                {
-                    "id": 3,
-                    "author": "juni8453",
-                    "image": "Comment image3",
-                    "content": "Comment content3",
-                    "createdAt": "2022-08-03"
-                }
-            ],
-            "labels": [],
-            "assignees": []
         },
         {
             "id": 8,
-            "title": "issueTitle7",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-02",
-            "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
+            "title": "타니 이슈2",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용2",
+            "createdAt": "2022-08-17",
+            "issueStatus": "closed",
+            "milestones": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
+            "comments": [],
+            "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         },
         {
             "id": 9,
-            "title": "",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-09",
+            "title": "타니 이슈3",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용3",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
+            "milestones": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
+            "comments": [],
+            "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         }
@@ -753,61 +877,43 @@ List 형태로 각 이슈가 담긴다.
 }
 ```
 
-#### 자신이 작성한 이슈 중 닫힌 이슈일 때 Server -> Client Response
+#### 자신이 작성한 이슈 중 닫힌 이슈일 때 Server -> Client Response 
 
-> GET `/api/issues/created_by/me?status=close`
+> GET `/api/issues/created_by/me?status=closed`
 
 ```json
 {
-    "openIssueCount": 3,
-    "closedIssueCount": 2,
-    "labelCount": 3,
+    "openIssueCount": 2,
+    "closedIssueCount": 1,
     "issues": [
         {
-            "id": 2,
-            "title": "issueTitle2",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
+            "id": 8,
+            "title": "타니 이슈2",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용2",
+            "createdAt": "2022-08-17",
             "issueStatus": "closed",
-            "milestoneTitle": "마일스톤 타이틀\n",
-            "comments": [
+            "milestones": [
                 {
-                    "id": 2,
-                    "author": "juni8453",
-                    "image": "Comment image2",
-                    "content": "Comment content2",
-                    "createdAt": "2022-08-03"
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
+            "comments": [],
             "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
-        },
-        {
-            "id": 4,
-            "title": "issueContent3",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
-            "issueStatus": "closed",
-            "milestoneTitle": " ",
-            "comments": [
-                {
-                    "id": 3,
-                    "author": "juni8453",
-                    "image": "Comment image3",
-                    "content": "Comment content3",
-                    "createdAt": "2022-08-03"
-                }
-            ],
-            "labels": [],
-            "assignees": []
         }
     ]
 }
@@ -819,119 +925,72 @@ List 형태로 각 이슈가 담긴다.
 
 ```json
 {
-    "openIssueCount": 3,
-    "closedIssueCount": 2,
-    "labelCount": 3,
+    "openIssueCount": 2,
+    "closedIssueCount": 1,
     "issues": [
         {
-            "id": 1,
-            "title": "Update Validation Test",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
+            "id": 7,
+            "title": "타니 이슈 1",
+            "author": "79444040",
+            "commentCount": 1,
+            "content": "타니 이슈 내용1",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": "마일스톤 타이틀\n",
+            "milestones": [
+                {
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
             "comments": [
                 {
-                    "id": 1,
-                    "author": "juni8453",
-                    "image": "Comment image",
-                    "content": "Comment content",
-                    "createdAt": "2022-08-03"
-                },
-                {
-                    "id": 4,
-                    "author": "juni8453",
-                    "image": "Comment image4",
-                    "content": "Comment content4",
-                    "createdAt": "2022-08-03"
+                    "id": 7,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
                 }
             ],
-            "labels": [
-                {
-                    "id": 2,
-                    "title": "test2",
-                    "description": "test2",
-                    "backgroundColor": "#234234",
-                    "textColor": "#234234"
-                },
-                {
-                    "id": 3,
-                    "title": "test3",
-                    "description": "test3",
-                    "backgroundColor": "#345345",
-                    "textColor": "#345345"
-                },
-                {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
-                }
-            ],
+            "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
-                },
-                {
                     "id": 2,
-                    "title": "test2",
-                    "image": "test2"
-                }
-            ]
-        },
-        {
-            "id": 8,
-            "title": "issueTitle7",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-02",
-            "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
-                }
-            ],
-            "assignees": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         },
         {
             "id": 9,
-            "title": "",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-09",
+            "title": "타니 이슈3",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용3",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
+            "milestones": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
+            "comments": [],
+            "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         }
@@ -946,197 +1005,101 @@ List 형태로 각 이슈가 담긴다.
 > GET `/api/issues/assignee_by/me
 ```json
 {
-    "openIssueCount": 5,
+    "openIssueCount": 2,
     "closedIssueCount": 1,
-    "labelCount": 3,
     "issues": [
         {
-            "id": 1,
-            "title": "Update Validation Test",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
+            "id": 7,
+            "title": "타니 이슈 1",
+            "author": "79444040",
+            "commentCount": 1,
+            "content": "타니 이슈 내용1",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": "마일스톤 타이틀\n",
-            "comments": [
-                {
-                    "id": 4,
-                    "author": "juni8453",
-                    "image": "Comment image4",
-                    "content": "Comment content4",
-                    "createdAt": "2022-08-03"
-                },
+            "milestones": [
                 {
                     "id": 1,
-                    "author": "juni8453",
-                    "image": "Comment image",
-                    "content": "Comment content",
-                    "createdAt": "2022-08-03"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
-            "labels": [
-                {
-                    "id": 2,
-                    "title": "test2",
-                    "description": "test2",
-                    "backgroundColor": "#234234",
-                    "textColor": "#234234"
-                },
-                {
-                    "id": 3,
-                    "title": "test3",
-                    "description": "test3",
-                    "backgroundColor": "#345345",
-                    "textColor": "#345345"
-                },
-                {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
-                }
-            ],
-            "assignees": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
-                },
-                {
-                    "id": 2,
-                    "title": "test2",
-                    "image": "test2"
-                }
-            ]
-        },
-        {
-            "id": 2,
-            "title": "issueTitle2",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
-            "issueStatus": "closed",
-            "milestoneTitle": "마일스톤 타이틀\n",
             "comments": [
                 {
-                    "id": 2,
-                    "author": "juni8453",
-                    "image": "Comment image2",
-                    "content": "Comment content2",
-                    "createdAt": "2022-08-03"
+                    "id": 7,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
                 }
             ],
             "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
-                }
-            ]
-        },
-        {
-            "id": 6,
-            "title": "issueTitle5",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-01",
-            "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
-                }
-            ],
-            "assignees": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
-                }
-            ]
-        },
-        {
-            "id": 7,
-            "title": "issueTitle6",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-01",
-            "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
-                }
-            ],
-            "assignees": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         },
         {
             "id": 8,
-            "title": "issueTitle7",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-02",
-            "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
+            "title": "타니 이슈2",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용2",
+            "createdAt": "2022-08-17",
+            "issueStatus": "closed",
+            "milestones": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
+            "comments": [],
+            "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         },
         {
             "id": 9,
-            "title": "",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-09",
+            "title": "타니 이슈3",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용3",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
+            "milestones": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
+            "comments": [],
+            "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         }
@@ -1146,37 +1109,39 @@ List 형태로 각 이슈가 담긴다.
 
 #### 닫힌 이슈 중 자신에게 할당된 이슈일 때, Server -> Client Response
 
-> GET `/api/issues/assignee_by/me?status=close`
+> GET `/api/issues/assignee_by/me?status=closed`
 
 ```json
 {
-    "openIssueCount": 5,
+    "openIssueCount": 2,
     "closedIssueCount": 1,
-    "labelCount": 3,
     "issues": [
         {
-            "id": 2,
-            "title": "issueTitle2",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
+            "id": 8,
+            "title": "타니 이슈2",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용2",
+            "createdAt": "2022-08-17",
             "issueStatus": "closed",
-            "milestoneTitle": "마일스톤 타이틀\n",
-            "comments": [
+            "milestones": [
                 {
-                    "id": 2,
-                    "author": "juni8453",
-                    "image": "Comment image2",
-                    "content": "Comment content2",
-                    "createdAt": "2022-08-03"
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
+            "comments": [],
             "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         }
@@ -1186,85 +1151,80 @@ List 형태로 각 이슈가 담긴다.
 
 #### 열린 이슈 중 자신에게 할당된 이슈일 때, Server -> Client Response
 
-> GET `/api/issues/managed_by?status=open&id=myID`
-> myID: 현재 로그인 되어있는 계정의 아이디
+> GET `/api/issues/assignee_by/me?status=open`
 
 ```json
 {
-  "openIssueCount": "열린 이슈 개수",
-  "closedIssueCount": "닫힌 이슈 개수",
-  "labelCount": "레이블 개수",
-  "milleStoneCount": "마일스톤 개수",
-  "issues": [
-    {
-      "id": 1,
-      "title": "이슈 타이틀",
-      "content": "Issue content",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd",
-      "labels": [
+    "openIssueCount": 2,
+    "closedIssueCount": 1,
+    "issues": [
         {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 7,
+            "title": "타니 이슈 1",
+            "author": "79444040",
+            "commentCount": 1,
+            "content": "타니 이슈 내용1",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
+            "comments": [
+                {
+                    "id": 7,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
+                }
+            ]
         },
         {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
+            "id": 9,
+            "title": "타니 이슈3",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용3",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
+            "comments": [],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
+                }
+            ]
         }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
-        },
-        {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
-        }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "open"
-    },
-    {
-      "id": 3,
-      "title": "이슈 타이틀",
-      "content": "Issue content",
-      "author": "작성자 아이디",
-      "createdAt": "yyyy-mm-dd",
-      "labels": [
-        {
-          "id": 1,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        },
-        {
-          "id": 2,
-          "title": "레이블 이름",
-          "backgroundColor": "배경색",
-          "textColor" : "글자색"
-        }
-      ],
-      "mileStoneTitle": "마일스톤 이름",
-      "assignees": [
-        {
-          "id": 1,
-          "image": "담당자 프로필 이미지"
-        },
-        {
-          "id": 2,
-          "image": "담당자 프로필 이미지"
-        }
-      ],
-      "image": "이슈 작성자 프로필 이미지",
-      "status": "open"
-    }
-  ]
+    ]
 }
 ```
 
@@ -1276,115 +1236,104 @@ List 형태로 각 이슈가 담긴다.
 > GET `/api/issues/commented_by/me
 ```json
 {
-    "openIssueCount": 1,
-    "closedIssueCount": 2,
-    "labelCount": 3,
+    "openIssueCount": 2,
+    "closedIssueCount": 1,
     "issues": [
         {
-            "id": 2,
-            "title": "issueTitle2",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
-            "issueStatus": "closed",
-            "milestoneTitle": "마일스톤 타이틀\n",
-            "comments": [
+            "id": 5,
+            "title": "밀리 이슈 2",
+            "author": "85419343",
+            "commentCount": 2,
+            "content": "밀리 이슈 내용2",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
                 {
                     "id": 2,
-                    "author": "juni8453",
-                    "image": "Comment image2",
-                    "content": "Comment content2",
-                    "createdAt": "2022-08-03"
+                    "title": "[FE] Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Common Components",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 2,
+                    "closeIssueCount": 0
                 }
             ],
-            "labels": [],
-            "assignees": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
-                }
-            ]
-        },
-        {
-            "id": 4,
-            "title": "issueContent3",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
-            "issueStatus": "closed",
-            "milestoneTitle": " ",
             "comments": [
                 {
-                    "id": 3,
-                    "author": "juni8453",
-                    "image": "Comment image3",
-                    "content": "Comment content3",
-                    "createdAt": "2022-08-03"
+                    "id": 4,
+                    "author": "jaypedia",
+                    "image": "https://avatars.githubusercontent.com/u/85419343?v=4",
+                    "content": "안녕하세요 밀리 입니다. 테스트용 댓글 입니다2.",
+                    "createdAt": "2022-08-17"
+                },
+                {
+                    "id": 5,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
                 }
             ],
             "labels": [],
             "assignees": []
         },
         {
-            "id": 1,
-            "title": "Update Validation Test",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
+            "id": 7,
+            "title": "타니 이슈 1",
+            "author": "79444040",
+            "commentCount": 1,
+            "content": "타니 이슈 내용1",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": "마일스톤 타이틀\n",
+            "milestones": [
+                {
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
             "comments": [
                 {
-                    "id": 1,
-                    "author": "juni8453",
-                    "image": "Comment image",
-                    "content": "Comment content",
-                    "createdAt": "2022-08-03"
-                },
-                {
-                    "id": 4,
-                    "author": "juni8453",
-                    "image": "Comment image4",
-                    "content": "Comment content4",
-                    "createdAt": "2022-08-03"
+                    "id": 7,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
                 }
             ],
-            "labels": [
-                {
-                    "id": 3,
-                    "title": "test3",
-                    "description": "test3",
-                    "backgroundColor": "#345345",
-                    "textColor": "#345345"
-                },
-                {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
-                },
-                {
-                    "id": 2,
-                    "title": "test2",
-                    "description": "test2",
-                    "backgroundColor": "#234234",
-                    "textColor": "#234234"
-                }
-            ],
+            "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
-                },
-                {
                     "id": 2,
-                    "title": "test2",
-                    "image": "test2"
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
+        },
+        {
+            "id": 6,
+            "title": "밀리 이슈 3",
+            "author": "85419343",
+            "commentCount": 1,
+            "content": "밀리 이슈 내용3",
+            "createdAt": "2022-08-17",
+            "issueStatus": "closed",
+            "milestones": [],
+            "comments": [
+                {
+                    "id": 6,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [],
+            "assignees": []
         }
     ]
 }
@@ -1456,67 +1405,81 @@ List 형태로 각 이슈가 담긴다.
 
 ```json
 {
-    "openIssueCount": 1,
-    "closedIssueCount": 2,
-    "labelCount": 3,
+    "openIssueCount": 2,
+    "closedIssueCount": 1,
     "issues": [
         {
-            "id": 1,
-            "title": "Update Validation Test",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
+            "id": 5,
+            "title": "밀리 이슈 2",
+            "author": "85419343",
+            "commentCount": 2,
+            "content": "밀리 이슈 내용2",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": "마일스톤 타이틀\n",
+            "milestones": [
+                {
+                    "id": 2,
+                    "title": "[FE] Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Common Components",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 2,
+                    "closeIssueCount": 0
+                }
+            ],
             "comments": [
                 {
                     "id": 4,
-                    "author": "juni8453",
-                    "image": "Comment image4",
-                    "content": "Comment content4",
-                    "createdAt": "2022-08-03"
+                    "author": "jaypedia",
+                    "image": "https://avatars.githubusercontent.com/u/85419343?v=4",
+                    "content": "안녕하세요 밀리 입니다. 테스트용 댓글 입니다2.",
+                    "createdAt": "2022-08-17"
                 },
                 {
-                    "id": 1,
-                    "author": "juni8453",
-                    "image": "Comment image",
-                    "content": "Comment content",
-                    "createdAt": "2022-08-03"
+                    "id": 5,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
                 }
             ],
-            "labels": [
-                {
-                    "id": 3,
-                    "title": "test3",
-                    "description": "test3",
-                    "backgroundColor": "#345345",
-                    "textColor": "#345345"
-                },
-                {
-                    "id": 2,
-                    "title": "test2",
-                    "description": "test2",
-                    "backgroundColor": "#234234",
-                    "textColor": "#234234"
-                },
+            "labels": [],
+            "assignees": []
+        },
+        {
+            "id": 7,
+            "title": "타니 이슈 1",
+            "author": "79444040",
+            "commentCount": 1,
+            "content": "타니 이슈 내용1",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
+            "comments": [
+                {
+                    "id": 7,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
-                },
-                {
                     "id": 2,
-                    "title": "test2",
-                    "image": "test2"
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         }
@@ -1539,115 +1502,334 @@ List 형태로 각 이슈가 담긴다.
 
 #### 이슈 제목으로 검색 시 해당하는 모든 이슈 조회 Server -> Client Response
 
-> GET `/api/issues?title=이슈타이틀`
-- title 로 검색했을 때
+> GET `/api/issues?title=검색하고픈 이슈 타이틀`
+- 이슈 로 검색했을 때
 
 ```json
 {
-    "openIssueCount": 3,
-    "closedIssueCount": 1,
-    "labelCount": 3,
+    "openIssueCount": 6,
+    "closedIssueCount": 3,
     "issues": [
         {
+            "id": 1,
+            "title": "검봉 이슈1",
+            "author": "78953393",
+            "commentCount": 1,
+            "content": "검봉 이슈 내용1",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
+            "comments": [
+                {
+                    "id": 1,
+                    "author": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4",
+                    "content": "안녕하세요 검봉 입니다. 테스트용 댓글 입니다1.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "✨ Feature",
+                    "description": "New features",
+                    "backgroundColor": "#a2eeef",
+                    "textColor": "#0A071B"
+                },
+                {
+                    "id": 2,
+                    "title": "🎨 Design",
+                    "description": "Styling",
+                    "backgroundColor": "#FEF2C0",
+                    "textColor": "#0A071B"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
+                }
+            ]
+        },
+        {
             "id": 2,
-            "title": "issueTitle2",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
-            "issueStatus": "closed",
-            "milestoneTitle": "마일스톤 타이틀\n",
+            "title": "검봉 이슈2",
+            "author": "78953393",
+            "commentCount": 1,
+            "content": "검봉 이슈 내용2",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
             "comments": [
                 {
                     "id": 2,
-                    "author": "juni8453",
-                    "image": "Comment image2",
-                    "content": "Comment content2",
-                    "createdAt": "2022-08-03"
+                    "author": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4",
+                    "content": "안녕하세요 검봉 입니다. 테스트용 댓글 입니다2.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 3,
+                    "title": "🧊 EPIC",
+                    "description": "The largest unit of work",
+                    "backgroundColor": "#23026B",
+                    "textColor": "#FEFEFE"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "검봉 이슈3",
+            "author": "78953393",
+            "commentCount": 0,
+            "content": "검봉 이슈 내용3",
+            "createdAt": "2022-08-17",
+            "issueStatus": "closed",
+            "milestones": [],
+            "comments": [],
+            "labels": [
+                {
+                    "id": 4,
+                    "title": "🔨 Refactor",
+                    "description": "Code refactoring",
+                    "backgroundColor": "#f29a4e",
+                    "textColor": "#0A071B"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "밀리 이슈 1",
+            "author": "85419343",
+            "commentCount": 1,
+            "content": "밀리 이슈 내용1",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 2,
+                    "title": "[FE] Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Common Components",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 2,
+                    "closeIssueCount": 0
+                }
+            ],
+            "comments": [
+                {
+                    "id": 3,
+                    "author": "jaypedia",
+                    "image": "https://avatars.githubusercontent.com/u/85419343?v=4",
+                    "content": "안녕하세요 밀리 입니다. 테스트용 댓글 입니다1.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 5,
+                    "title": "✅ Test",
+                    "description": "Testing(storybook, jest...)",
+                    "backgroundColor": "#ccffc4",
+                    "textColor": "#0A071B"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "title": "밀리 이슈 2",
+            "author": "85419343",
+            "commentCount": 2,
+            "content": "밀리 이슈 내용2",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 2,
+                    "title": "[FE] Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Common Components",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 2,
+                    "closeIssueCount": 0
+                }
+            ],
+            "comments": [
+                {
+                    "id": 4,
+                    "author": "jaypedia",
+                    "image": "https://avatars.githubusercontent.com/u/85419343?v=4",
+                    "content": "안녕하세요 밀리 입니다. 테스트용 댓글 입니다2.",
+                    "createdAt": "2022-08-17"
+                },
+                {
+                    "id": 5,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [],
+            "assignees": []
+        },
+        {
+            "id": 6,
+            "title": "밀리 이슈 3",
+            "author": "85419343",
+            "commentCount": 1,
+            "content": "밀리 이슈 내용3",
+            "createdAt": "2022-08-17",
+            "issueStatus": "closed",
+            "milestones": [],
+            "comments": [
+                {
+                    "id": 6,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [],
+            "assignees": []
+        },
+        {
+            "id": 7,
+            "title": "타니 이슈 1",
+            "author": "79444040",
+            "commentCount": 1,
+            "content": "타니 이슈 내용1",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
+            "comments": [
+                {
+                    "id": 7,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
                 }
             ],
             "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
-                }
-            ]
-        },
-        {
-            "id": 6,
-            "title": "issueTitle5",
-            "author": "000000",
-            "createAt": "2022-08-01",
-            "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
-                }
-            ],
-            "assignees": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
-                }
-            ]
-        },
-        {
-            "id": 7,
-            "title": "issueTitle6",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-01",
-            "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
-                }
-            ],
-            "assignees": [
-                {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         },
         {
             "id": 8,
-            "title": "issueTitle7",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-02",
-            "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
+            "title": "타니 이슈2",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용2",
+            "createdAt": "2022-08-17",
+            "issueStatus": "closed",
+            "milestones": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
+            "comments": [],
+            "labels": [],
             "assignees": [
                 {
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "title": "타니 이슈3",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용3",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
                     "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
+            "comments": [],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         }
@@ -1657,37 +1839,88 @@ List 형태로 각 이슈가 담긴다.
 
 #### 이슈 제목으로 검색 시 모든 닫힌 이슈 조회 Server -> Client Response
 
-> GET `api/issues?title=이슈타이틀&status=close`
+> GET `api/issues?title=이슈타이틀&status=closed`
+이슈로 검색 했을때
 
 ```json
 {
-    "openIssueCount": 3,
-    "closedIssueCount": 1,
-    "labelCount": 3,
+    "openIssueCount": 6,
+    "closedIssueCount": 3,
     "issues": [
         {
-            "id": 2,
-            "title": "issueTitle2",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-07-28",
+            "id": 3,
+            "title": "검봉 이슈3",
+            "author": "78953393",
+            "commentCount": 0,
+            "content": "검봉 이슈 내용3",
+            "createdAt": "2022-08-17",
             "issueStatus": "closed",
-            "milestoneTitle": "마일스톤 타이틀\n",
-            "comments": [
+            "milestones": [],
+            "comments": [],
+            "labels": [
                 {
-                    "id": 2,
-                    "author": "juni8453",
-                    "image": "Comment image2",
-                    "content": "Comment content2",
-                    "createdAt": "2022-08-03"
+                    "id": 4,
+                    "title": "🔨 Refactor",
+                    "description": "Code refactoring",
+                    "backgroundColor": "#f29a4e",
+                    "textColor": "#0A071B"
                 }
             ],
-            "labels": [],
             "assignees": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "title": "밀리 이슈 3",
+            "author": "85419343",
+            "commentCount": 1,
+            "content": "밀리 이슈 내용3",
+            "createdAt": "2022-08-17",
+            "issueStatus": "closed",
+            "milestones": [],
+            "comments": [
+                {
+                    "id": 6,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [],
+            "assignees": []
+        },
+        {
+            "id": 8,
+            "title": "타니 이슈2",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용2",
+            "createdAt": "2022-08-17",
+            "issueStatus": "closed",
+            "milestones": [
+                {
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
+            "comments": [],
+            "labels": [],
+            "assignees": [
+                {
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         }
@@ -1698,88 +1931,256 @@ List 형태로 각 이슈가 담긴다.
 #### 이슈 제목으로 검색 시 모든 열린 이슈 조회 Server -> Client Response
 
 > GET `/api/issues?title=이슈타이틀&status=open`
+이슈로 검색 했을때
 
 ```json
 {
-    "openIssueCount": 3,
-    "closedIssueCount": 1,
-    "labelCount": 3,
+    "openIssueCount": 6,
+    "closedIssueCount": 3,
     "issues": [
         {
-            "id": 6,
-            "title": "issueTitle5",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-01",
+            "id": 1,
+            "title": "검봉 이슈1",
+            "author": "78953393",
+            "commentCount": 1,
+            "content": "검봉 이슈 내용1",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
+            "milestones": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
+            "comments": [
+                {
+                    "id": 1,
+                    "author": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4",
+                    "content": "안녕하세요 검봉 입니다. 테스트용 댓글 입니다1.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 2,
+                    "title": "🎨 Design",
+                    "description": "Styling",
+                    "backgroundColor": "#FEF2C0",
+                    "textColor": "#0A071B"
+                },
+                {
+                    "id": 1,
+                    "title": "✨ Feature",
+                    "description": "New features",
+                    "backgroundColor": "#a2eeef",
+                    "textColor": "#0A071B"
                 }
             ],
             "assignees": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
                 }
             ]
+        },
+        {
+            "id": 2,
+            "title": "검봉 이슈2",
+            "author": "78953393",
+            "commentCount": 1,
+            "content": "검봉 이슈 내용2",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 1,
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
+                }
+            ],
+            "comments": [
+                {
+                    "id": 2,
+                    "author": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4",
+                    "content": "안녕하세요 검봉 입니다. 테스트용 댓글 입니다2.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 3,
+                    "title": "🧊 EPIC",
+                    "description": "The largest unit of work",
+                    "backgroundColor": "#23026B",
+                    "textColor": "#FEFEFE"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "밀리 이슈 1",
+            "author": "85419343",
+            "commentCount": 1,
+            "content": "밀리 이슈 내용1",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 2,
+                    "title": "[FE] Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Common Components",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 2,
+                    "closeIssueCount": 0
+                }
+            ],
+            "comments": [
+                {
+                    "id": 3,
+                    "author": "jaypedia",
+                    "image": "https://avatars.githubusercontent.com/u/85419343?v=4",
+                    "content": "안녕하세요 밀리 입니다. 테스트용 댓글 입니다1.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [
+                {
+                    "id": 5,
+                    "title": "✅ Test",
+                    "description": "Testing(storybook, jest...)",
+                    "backgroundColor": "#ccffc4",
+                    "textColor": "#0A071B"
+                }
+            ],
+            "assignees": [
+                {
+                    "id": 1,
+                    "title": "geombong",
+                    "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "title": "밀리 이슈 2",
+            "author": "85419343",
+            "commentCount": 2,
+            "content": "밀리 이슈 내용2",
+            "createdAt": "2022-08-17",
+            "issueStatus": "open",
+            "milestones": [
+                {
+                    "id": 2,
+                    "title": "[FE] Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Common Components",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 2,
+                    "closeIssueCount": 0
+                }
+            ],
+            "comments": [
+                {
+                    "id": 4,
+                    "author": "jaypedia",
+                    "image": "https://avatars.githubusercontent.com/u/85419343?v=4",
+                    "content": "안녕하세요 밀리 입니다. 테스트용 댓글 입니다2.",
+                    "createdAt": "2022-08-17"
+                },
+                {
+                    "id": 5,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [],
+            "assignees": []
         },
         {
             "id": 7,
-            "title": "issueTitle6",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-01",
+            "title": "타니 이슈 1",
+            "author": "79444040",
+            "commentCount": 1,
+            "content": "타니 이슈 내용1",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
+            "milestones": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
+            "comments": [
+                {
+                    "id": 7,
+                    "author": "tany",
+                    "image": "https://avatars.githubusercontent.com/u/79444040?v=4",
+                    "content": "안녕하세요 타니 입니다. 테스트용 댓글입니다.",
+                    "createdAt": "2022-08-17"
+                }
+            ],
+            "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         },
         {
-            "id": 8,
-            "title": "issueTitle7",
-            "content": "Issue content",
-            "author": "000000",
-            "createdAt": "2022-08-02",
+            "id": 9,
+            "title": "타니 이슈3",
+            "author": "79444040",
+            "commentCount": 0,
+            "content": "타니 이슈 내용3",
+            "createdAt": "2022-08-17",
             "issueStatus": "open",
-            "milestoneTitle": " ",
-            "comments": [],
-            "labels": [
+            "milestones": [
                 {
                     "id": 1,
-                    "title": "test",
-                    "description": "test",
-                    "backgroundColor": "#123123",
-                    "textColor": "#123123"
+                    "title": "[BE] New Week 1",
+                    "dueDate": "2022-08-24",
+                    "description": "Make API",
+                    "milestoneStatus": "open",
+                    "openIssueCount": 4,
+                    "closeIssueCount": 1
                 }
             ],
+            "comments": [],
+            "labels": [],
             "assignees": [
                 {
-                    "id": 1,
-                    "title": "test",
-                    "image": "test"
+                    "id": 2,
+                    "title": "tany",
+                    "image": "null"
                 }
             ]
         }
@@ -1914,73 +2315,64 @@ List 형태로 각 이슈가 담긴다.
 #### 이슈 상세 페이지 접속 시, Server -> Client Response
 
 > GET `/api/issues/{id}`
+id 를 1로 했을때
 
 ```json
 {
- {
     "id": 1,
-    "title": "Update Validation Test",
-    "content": "Issue content",
-    "author": "000000",
-    "commentCount": 2,
-    "createdAt": "2022-07-28",
+    "title": "검봉 이슈1",
+    "author": "78953393",
+    "commentCount": 1,
+    "content": "검봉 이슈 내용1",
+    "createdAt": "2022-08-17",
     "issueStatus": "open",
-    "milestoneTitle": "마일스톤 타이틀\n",
-    "comments": [
-        {
-            "id": 4,
-            "author": "juni8453",
-            "image": "Comment image4",
-            "content": "Comment content4",
-            "createdAt": "2022-08-03"
-        },
+    "milestones": [
         {
             "id": 1,
-            "author": "juni8453",
-            "image": "Comment image",
-            "content": "Comment content",
-            "createdAt": "2022-08-03"
+            "title": "[BE] New Week 1",
+            "dueDate": "2022-08-24",
+            "description": "Make API",
+            "milestoneStatus": "open",
+            "openIssueCount": 4,
+            "closeIssueCount": 1
+        }
+    ],
+    "comments": [
+        {
+            "id": 1,
+            "author": "geombong",
+            "image": "https://avatars.githubusercontent.com/u/78953393?v=4",
+            "content": "안녕하세요 검봉 입니다. 테스트용 댓글 입니다1.",
+            "createdAt": "2022-08-17"
         }
     ],
     "labels": [
         {
-            "id": 2,
-            "title": "test2",
-            "description": "test2",
-            "backgroundColor": "#234234",
-            "textColor": "#234234"
-        },
-        {
-            "id": 3,
-            "title": "test3",
-            "description": "test3",
-            "backgroundColor": "#345345",
-            "textColor": "#345345"
-        },
-        {
             "id": 1,
-            "title": "test",
-            "description": "test",
-            "backgroundColor": "#123123",
-            "textColor": "#123123"
+            "title": "✨ Feature",
+            "description": "New features",
+            "backgroundColor": "#a2eeef",
+            "textColor": "#0A071B"
+        },
+        {
+            "id": 2,
+            "title": "🎨 Design",
+            "description": "Styling",
+            "backgroundColor": "#FEF2C0",
+            "textColor": "#0A071B"
         }
     ],
     "assignees": [
         {
             "id": 1,
-            "title": "test",
-            "image": "test"
-        },
-        {
-            "id": 2,
-            "title": "test2",
-            "image": "test2"
+            "title": "geombong",
+            "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
         }
     ]
 }
 
 /*
-assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
+assignees, labels, milestiones 는 빈 값이 Response 될 때도 있다.
 */
 ```
 
@@ -2041,28 +2433,56 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
 
 ```json
 {
-    "labelCount": 3,
+    "labelCount": 7,
     "labels": [
         {
             "id": 1,
-            "title": "test",
-            "description": "test",
-            "backgroundColor": "#123123",
-            "textColor": "#123123"
+            "title": "✨ Feature",
+            "description": "New features",
+            "backgroundColor": "#a2eeef",
+            "textColor": "#0A071B"
         },
         {
             "id": 2,
-            "title": "test2",
-            "description": "test2",
-            "backgroundColor": "#234234",
-            "textColor": "#234234"
+            "title": "🎨 Design",
+            "description": "Styling",
+            "backgroundColor": "#FEF2C0",
+            "textColor": "#0A071B"
         },
         {
             "id": 3,
-            "title": "test3",
-            "description": "test3",
-            "backgroundColor": "#345345",
-            "textColor": "#345345"
+            "title": "🧊 EPIC",
+            "description": "The largest unit of work",
+            "backgroundColor": "#23026B",
+            "textColor": "#FEFEFE"
+        },
+        {
+            "id": 4,
+            "title": "🔨 Refactor",
+            "description": "Code refactoring",
+            "backgroundColor": "#f29a4e",
+            "textColor": "#0A071B"
+        },
+        {
+            "id": 5,
+            "title": "✅ Test",
+            "description": "Testing(storybook, jest...)",
+            "backgroundColor": "#ccffc4",
+            "textColor": "#0A071B"
+        },
+        {
+            "id": 6,
+            "title": "⚙ Setting",
+            "description": "Development environment settings",
+            "backgroundColor": "#e3dede",
+            "textColor": "#0A071B"
+        },
+        {
+            "id": 7,
+            "title": "🥰 Accessibility",
+            "description": "Web accessibility",
+            "backgroundColor": "#facfcf",
+            "textColor": "#0A071B"
         }
     ]
 }
@@ -2136,23 +2556,21 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
     "milestones": [
         {
             "id": 1,
-            "title": "마일스톤 타이틀\n",
-            "updatedAt": "2022-07-30",
-            "dueDate": "2022-07-31",
-            "description": "마일스톤 설명",
-            "milestoneStatus": "open"
-            "openIssueCount": 1,
-            "closedIssueCount": 1,
+            "title": "[BE] New Week 1",
+            "dueDate": "2022-08-24",
+            "description": "Make API",
+            "milestoneStatus": "open",
+            "openIssueCount": 4,
+            "closeIssueCount": 1
         },
         {
             "id": 2,
-            "title": "마일스톤 제목",
-            "startDate": "2022-08-02",
-            "endDate": "2022-08-09",
-            "description": "마일스톤 설명",
+            "title": "[FE] Week 1",
+            "dueDate": "2022-08-24",
+            "description": "Common Components",
             "milestoneStatus": "open",
-            "openIssueCount": 1,
-            "closedIssueCount": 1,
+            "openIssueCount": 2,
+            "closeIssueCount": 0
         }
     ]
 }
@@ -2221,19 +2639,20 @@ assignees, labels, mileStoneName 빈 값이 Response 될 때도 있다.
     "assignees": [
         {
             "id": 1,
-            "title": "test",
-            "image": "test"
+            "title": "geombong",
+            "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
         },
         {
             "id": 2,
-            "title": "test2",
-            "image": "test2"
+            "title": "tany",
+            "image": "null"
         }
     ]
 }
 
 /*
 담당자가 없는 경우 빈 리스트 [] 를 반환한다.
+담당자 이미지로 null 값이 들어올 수도 있다.
 */
 ```
 
