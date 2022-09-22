@@ -2294,7 +2294,9 @@ List 형태로 각 이슈가 담긴다.
     "labelIds": [
         1
     ],
-    "milestoneId": 1
+    "milestoneIds": [
+        1
+    ]
 }
 ```
 
@@ -2639,12 +2641,12 @@ assignees, labels, milestiones 는 빈 값이 Response 될 때도 있다.
     "assignees": [
         {
             "id": 1,
-            "title": "geombong",
+            "userId": "geombong",
             "image": "https://avatars.githubusercontent.com/u/78953393?v=4"
         },
         {
             "id": 2,
-            "title": "tany",
+            "userId": "tany",
             "image": "null"
         }
     ]
