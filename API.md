@@ -44,7 +44,7 @@
 ## 이슈 리스트 필요 API
 
 - 모든 이슈 리스트 API
-- 열린 이슈 리스트 API(default)
+- 열린 이슈 리스트 API
 - 닫힌 이슈 리스트 API
 
 ### 모든 이슈 리스트 API
@@ -398,7 +398,7 @@ List 형태로 각 이슈가 담긴다.
 
 #### 열린 이슈 리스트 확인 시 Server -> Client Response
 
-> GET `/api/issues/{status}`
+> GET `/api/issues?is={status}`
 
 ```json
 {
@@ -659,7 +659,7 @@ List 형태로 각 이슈가 담긴다.
 
 #### 닫힌 이슈 리스트 확인 시 Server -> Client Response
 
-> GET `api/issues/{status}`
+> GET `api/issues?is={status}`
 
 ```json
 {
