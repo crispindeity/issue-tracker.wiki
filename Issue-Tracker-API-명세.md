@@ -5,9 +5,9 @@
 <br>
 <details>
 
-## 이슈 저장
 <summary> 💡 이슈 저장 </summary>
 
+## 이슈 저장
 ### URL
 > `POST` /api/issues
 
@@ -71,6 +71,8 @@
 <br>
 <details>
 <summary> 💡 이슈 삭제 </summary>
+
+## 이슈 삭제
 
 ### URL
 > `DELETE` /api/issues/{id}
