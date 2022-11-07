@@ -402,32 +402,562 @@
 ```
 
 </details>
-
-
-<br>
-<detail>
-
-
-</detail>
-
-
 </details>
 
-
-
-
-
+<br>
 
 
 <details>
 <summary>📌 Milestone API</summary>
+<br>
+<details>
+<summary> 💡 마일스톤 저장 </summary>
 
+### URL
+> `POST` /api/milestones
+
+### Method Name
+> Long save()
+
+### Request Parameter to Server
+> RequestSaveMilestoneDto.class
+
+### Request Json
+```json
+{
+    "title" : "Milestone Title",
+    "description" : "Milestone Description",
+    "dueDate" : "2022-12-12"
+}
+```
+
+### Response Json
+```json
+{
+  1
+}
+```
+
+### Exception 
+> 마일스톤 제목이 50글자를 넘는 경우 발생하는 예외
+```json
+  {
+  "validationErrors" : {
+    "title": "Milestone 의 제목은 50글자를 넘을 수 없습니다."
+  }
+}
+```
+
+> 마일스톤 본문이 800글자를 넘는 경우 발생하는 예외
+```json
+  {
+  "validationErrors" : {
+    "description": "Milestone 의 본문은 800글자를 넘을 수 없습니다."
+  }
+}
+```
+
+> 마일스톤 제목이 공백인 경우 발생하는 예외
+```json
+  {
+  "validationErrors" : {
+    "title": "Milestone 의 제목은 공백일 수 없습니다."
+  }
+}
+```
 </details>
+
+<br>
+
+<details>
+<summary> 💡 마일스톤 삭제 </summary>
+
+### URL
+> `DELETE` /api/milestones/{id}
+
+### Method Name
+> void delete()
+
+### Request Parameter to Server
+> Long id (삭제할 Milestone ID)
+
+### Response Json
+```json
+{
+  1
+}
+```
+
+### Exception 
+> 존재하지 않는 Milestone ID 가 인자로 왔을 때 발생하는 예외
+```json
+{
+  "errorMessage": "해당 Milestone 은 존재하지 않습니다." 
+}
+```
+</details>
+
+<br>
+
+<details>
+<summary> 💡 마일스톤 수정 </summary>
+
+### URL
+> `POST` /api/milestones/{id}
+
+### Method Name
+> Long update()
+
+### Request Parameter to Server
+> Long id (수정할 Milestone ID) <br><br>
+> RequestUpdateMilestoneDto.class
+
+### Request Json
+```json
+{
+    "title" : "Update Milestone Title",
+    "description" : "Update Milestone Description",
+    "dueDate" : "2022-12-12",
+    "milestoneStatus" : "closed"
+}
+```
+
+### Response Json
+```json
+{
+  1
+}
+```
+
+### Exception 
+> 마일스톤 제목이 50글자를 넘는 경우 발생하는 예외
+```json
+  {
+  "validationErrors" : {
+    "title": "Milestone 의 제목은 50글자를 넘을 수 없습니다."
+  }
+}
+```
+
+> 마일스톤 본문이 800글자를 넘는 경우 발생하는 예외
+```json
+  {
+  "validationErrors" : {
+    "description": "Milestone 의 본문은 800글자를 넘을 수 없습니다."
+  }
+}
+```
+
+> 마일스톤 본문이 800글자를 넘는 경우 발생하는 예외
+```json
+  {
+  "validationErrors" : {
+    "description": "Milestone 의 본문은 800글자를 넘을 수 없습니다."
+  }
+}
+
+> 존재하지 않는 Milestone ID 가 인자로 왔을 때 발생하는 예외
+```json
+{
+  "errorMessage": "해당 Milestone 은 존재하지 않습니다." 
+}
+```
+</details>
+
+<br>
+
+<details>
+<summary> 💡 모든 마일스톤목록 조회 </summary>
+
+### URL
+> `GET` /api/milestones
+
+### Method Name
+> ResponseReadAllMilestonesDto read()
+
+### Response Json
+```json
+{
+    "allMilestoneCount": 3,
+    "openMilestoneCount": 2,
+    "closedMilestoneCount": 1,
+    "milestones": [
+        {
+            "id": 1,
+            "title": "[BE] New Week 1",
+            "dueDate": "2022-11-14",
+            "description": "Make API",
+            "milestoneStatus": "open",
+            "openIssueCount": 125,
+            "closeIssueCount": 127
+        },
+        {
+            "id": 2,
+            "title": "[FE] Week 1",
+            "dueDate": "2022-11-14",
+            "description": "Common Components",
+            "milestoneStatus": "open",
+            "openIssueCount": 127,
+            "closeIssueCount": 121
+        },
+        {
+            "id": 3,
+            "title": "Update Milestone Title",
+            "dueDate": "2022-12-12",
+            "description": "Update Milestone Description",
+            "milestoneStatus": "closed",
+            "openIssueCount": 0,
+            "closeIssueCount": 0
+        }
+    ]
+}
+```
+</details>
+
+<br>
+
+<details>
+<summary> 💡 Open 또는 Closed 된 마일스톤목록 조회 </summary>
+
+### URL
+> `GET` /api/milestones?is=open <br><br>
+> `GET` /api/milestones?is=closed
+
+### Method Name
+> ResponseReadAllMilestonesDto readOpenAndCloseMilestones()
+
+### Response Json
+> 아래는 open 일 때, 조회된 마일스톤 목록을 응답받은 Json 이다. <br><br>
+> closed 를 쿼리 파라미터로 받는다면 하나의 마일스톤만이 응답된다.
+```json
+{
+    "allMilestoneCount": 3,
+    "openMilestoneCount": 2,
+    "closedMilestoneCount": 1,
+    "milestones": [
+        {
+            "id": 1,
+            "title": "[BE] New Week 1",
+            "dueDate": "2022-11-14",
+            "description": "Make API",
+            "milestoneStatus": "open",
+            "openIssueCount": 125,
+            "closeIssueCount": 127
+        },
+        {
+            "id": 2,
+            "title": "[FE] Week 1",
+            "dueDate": "2022-11-14",
+            "description": "Common Components",
+            "milestoneStatus": "open",
+            "openIssueCount": 127,
+            "closeIssueCount": 121
+        }
+    ]
+}
+```
+</details>
+
+<br>
+
+<details>
+<summary> 💡 마일스톤 단건조회 </summary>
+
+### URL
+> `GET` /api/milestones/{id}
+
+### Method Name
+> ResponseMilestoneDto detail()
+
+### Response Json
+```json
+{
+    "id": 1,
+    "title": "[BE] New Week 1",
+    "dueDate": "2022-11-14",
+    "description": "Make API",
+    "milestoneStatus": "open",
+    "openIssueCount": 125,
+    "closeIssueCount": 127
+}
+```
+
+##Exception
+> 존재하지 않는 Milestone ID 가 인자로 왔을 때 발생하는 예외
+```json
+{
+  "errorMessage": "해당 Milestone 은 존재하지 않습니다." 
+}
+```
+</details>
+</details>
+<br>
 
 <details>
 <summary>📌 Label API</summary>
+<br>
+<details>
+<summary> 💡 레이블 저장 </summary>
 
+### URL
+> `POST` /api/labels
+
+### Method Name
+> Long save()
+
+### Request Parameter to Server
+> RequestLabelDto.class
+
+### Request Json
+```json
+{
+    "title" : "Label Title",
+    "description" : "Milestone Description",
+    "backgroundColor" : "#333333",
+    "testColor" : "111111"
+}
+```
+
+### Response Json
+```json
+{
+  1
+}
+```
+
+### Exception 
+> 레이블 제목이 20글자를 넘는 경우 발생하는 예외
+```json
+  {
+  "validationErrors" : {
+    "title": "Label 의 제목은 20글자를 넘을 수 없습니다."
+  }
+}
+```
+
+> 레이블 본문이 100글자를 넘는 경우 발생하는 예외
+```json
+  {
+  "validationErrors" : {
+    "description": "Label의 설명은 100글자를 넘을 수 없습니다."
+  }
+}
+```
+
+> 배경색 코드가 올바르지 않은 경우
+```json
+  {
+  "validationErrors" : {
+    "backgroundColor": "올바른 color 코드가 아닙니다."
+  }
+}
+```
+
+> 글자색 코드가 올바르지 않은 경우
+```json
+  {
+  "validationErrors" : {
+    "textColor": "올바른 color 코드가 아닙니다."
+  }
+}
+```
 </details>
+
+<br>
+
+<details>
+<summary> 💡 레이블 삭제 </summary>
+
+### URL
+> `DELETE` /api/labels/{id}
+
+### Method Name
+> void delete()
+
+### Request Parameter to Server
+> Long id (삭제할 Label ID) <br><br>
+> RequestLabelDto.class
+
+
+### Response Json
+```json
+{
+  1
+}
+```
+
+### Exception 
+> 존재하지 않는 Label ID 를 인자로 받았을 경우 발생하는 예외
+```json
+{
+  "errorMessage" : "존재하지 않는 Label 입니다."
+}
+```
+</details>
+
+<br>
+
+<details>
+<summary> 💡 레이블 수정</summary>
+
+### URL
+> `POST` /api/labels/{id}
+
+### Method Name
+> Long update()
+
+### Request Parameter to Server
+> Long id (삭제할 Label ID) <br><br>
+> RequestLabelDto.class
+
+### Request Json
+```json
+{
+    "title" : "Update Label Title",
+    "description" : "Update Label Description",
+    "backgroundColor" : "#343434",
+    "textColor" : "#222222"
+}
+```
+
+### Response Json
+```json
+{
+  1
+}
+```
+
+### Exception 
+> 레이블 제목이 20글자를 넘는 경우 발생하는 예외
+```json
+  {
+  "validationErrors" : {
+    "title": "Label 의 제목은 20글자를 넘을 수 없습니다."
+  }
+}
+```
+
+> 레이블 본문이 100글자를 넘는 경우 발생하는 예외
+```json
+  {
+  "validationErrors" : {
+    "description": "Label의 설명은 100글자를 넘을 수 없습니다."
+  }
+}
+```
+
+> 배경색 코드가 올바르지 않은 경우
+```json
+  {
+  "validationErrors" : {
+    "backgroundColor": "올바른 color 코드가 아닙니다."
+  }
+}
+```
+
+> 글자색 코드가 올바르지 않은 경우
+```json
+  {
+  "validationErrors" : {
+    "textColor": "올바른 color 코드가 아닙니다."
+  }
+}
+```
+
+> 존재하지 않는 Label ID 를 인자로 받았을 경우 발생하는 예외
+```json
+{
+  "errorMessage" : "존재하지 않는 Label 입니다."
+}
+```
+</details>
+
+<br>
+
+<details>
+<summary> 💡 레이블 목록조회 </summary>
+
+### URL
+> `GET` /api/labels
+
+### Method Name
+> ResponseLabelDto findAllLabels()
+
+### Response Json
+```json
+{
+    "labelCount": 9,
+    "labels": [
+        {
+            "id": 1,
+            "title": "✨ Feature",
+            "description": "New features",
+            "backgroundColor": "#a2eeef",
+            "textColor": "#0A071B"
+        },
+        {
+            "id": 2,
+            "title": "🎨 Design",
+            "description": "Styling",
+            "backgroundColor": "#FEF2C0",
+            "textColor": "#0A071B"
+        },
+        {
+            "id": 3,
+            "title": "🧊 EPIC",
+            "description": "The largest unit of work",
+            "backgroundColor": "#23026B",
+            "textColor": "#FEFEFE"
+        },
+        {
+            "id": 4,
+            "title": "🔨 Refactor",
+            "description": "Code refactoring",
+            "backgroundColor": "#f29a4e",
+            "textColor": "#0A071B"
+        },
+        {
+            "id": 5,
+            "title": "✅ Test",
+            "description": "Testing(storybook, jest...)",
+            "backgroundColor": "#ccffc4",
+            "textColor": "#0A071B"
+        },
+        {
+            "id": 6,
+            "title": "⚙ Setting",
+            "description": "Development environment settings",
+            "backgroundColor": "#e3dede",
+            "textColor": "#0A071B"
+        },
+        {
+            "id": 7,
+            "title": "🥰 Accessibility",
+            "description": "Web accessibility",
+            "backgroundColor": "#facfcf",
+            "textColor": "#0A071B"
+        },
+        {
+            "id": 8,
+            "title": "Label Title",
+            "description": "Milestone Description",
+            "backgroundColor": "#333333",
+            "textColor": "#111111"
+        },
+        {
+            "id": 9,
+            "title": "Update Label Title",
+            "description": "Update Label Description",
+            "backgroundColor": "#343434",
+            "textColor": "#222222"
+        }
+    ]
+}
+```
+</details>
+</details>
+
+<br>
 
 <details>
 <summary>📌 Assignee API</summary>
@@ -438,7 +968,6 @@
 <summary>📌 Comment API</summary>
 
 </details>
-
 
 
 
