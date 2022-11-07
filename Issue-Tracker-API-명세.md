@@ -9,13 +9,13 @@
 ### URL
 > `POST` /api/issues
 
-#### Method Name
+### Method Name
 > Long save()
 
-#### Request Parameter to Server
+### Request Parameter to Server
 > RequestSaveIssueDto.class
 
-#### Request Json
+### Request Json
 ```json
 {
     "title" : "Save Issue Title",
@@ -26,12 +26,12 @@
 }
 ```
 
-#### Response Json
+### Response Json
 ```json
 1
 ```
 
-#### Exception 
+### Exception 
 > Title 이 공백인 경우에 발생하는 예외
 ```json
 {
