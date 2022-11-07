@@ -1,4 +1,4 @@
-## 📝 Issue Tracker API 명세
+## Issue Tracker API 명세 📝 
 
 <details>
 <summary>📌 Issue API</summary>
@@ -7,7 +7,7 @@
 
 <summary> 💡 이슈 저장 </summary>
 
-## 🔍 이슈 저장
+## 이슈 저장 🔍 
 
 ### URL
 > `POST` /api/issues
@@ -71,9 +71,9 @@
 
 <br>
 <details>
-<summary> 🔍 이슈 삭제 </summary>
+<summary> 💡 이슈 삭제 </summary>
 
-## 🔍 이슈 삭제
+## 이슈 삭제 🔍 
 
 ### URL
 > `DELETE` /api/issues/{id}
@@ -101,7 +101,7 @@
 <details>
 <summary> 💡 이슈 Title, Content 수정 </summary>
 
-## 🔍 이슈 Title, Content 수정
+## 이슈 Title, Content 수정 🔍 
 
 ### URL
 > `POST` /api/issues/{id}
@@ -164,7 +164,7 @@
 <details>
 <summary> 💡 이슈의 Milestone, Labels, Assignees 수정 </summary>
 
-## 🔍 이슈의 Milestone, Labels, Assignees 수정
+## 이슈의 Milestone, Labels, Assignees 수정 🔍 
 
 ### URL
 > `POST` /api/issues/{id}/{updateType}
@@ -221,7 +221,7 @@
 <details>
 <summary> 💡 체크박스를 통한 단일 또는 다중 이슈 수정 </summary>
 
-## 🔍 체크박스를 통한 단일 또는 다중 이슈 수정
+## 체크박스를 통한 단일 또는 다중 이슈 수정 🔍
 
 ### URL
 > `POST` /api/issues/action
@@ -244,7 +244,7 @@
 <details>
 <summary> 💡 condition, page 에 따른 이슈목록 조회 </summary>
 
-## 🔍 condition, page 에 따른 이슈목록 조회
+## condition, page 에 따른 이슈목록 조회 🔍
 
 ### URL
 > `GET` /api/issues?q= ~ ... ?page= ~ <br><br>
@@ -357,7 +357,7 @@
 <details>
 <summary> 💡 이슈 단건조회 </summary>
 
-## 🔍 이슈 단건조회
+## 이슈 단건조회 🔍
 
 ### URL
 > `GET` /api/issues/{id}
@@ -428,7 +428,7 @@
 <details>
 <summary> 💡 마일스톤 저장 </summary>
 
-## 🔍 마일스톤 저장
+## 마일스톤 저장 🔍
 
 ### URL
 > `POST` /api/milestones
@@ -489,7 +489,7 @@
 <details>
 <summary> 💡 마일스톤 삭제 </summary>
 
-## 🔍 마일스톤 삭제
+## 마일스톤 삭제 🔍
 
 ### URL
 > `DELETE` /api/milestones/{id}
@@ -521,7 +521,7 @@
 <details>
 <summary> 💡 마일스톤 수정 </summary>
 
-## 🔍 마일스톤 수정
+## 마일스톤 수정 🔍
 
 ### URL
 > `POST` /api/milestones/{id}
@@ -590,7 +590,7 @@
 <details>
 <summary> 💡 모든 마일스톤 목록 조회 </summary>
 
-## 🔍 모든 마일스톤 목록 조회
+## 모든 마일스톤 목록 조회 🔍
 
 ### URL
 > `GET` /api/milestones
@@ -642,7 +642,7 @@
 <details>
 <summary> 💡 Open 또는 Closed 된 마일스톤 목록 조회 </summary>
 
-## 🔍 Open 또는 Closed 된 마일스톤 목록 조회
+## Open 또는 Closed 된 마일스톤 목록 조회 🔍
 
 ### URL
 > `GET` /api/milestones?is=open <br><br>
@@ -688,7 +688,7 @@
 <details>
 <summary> 💡 마일스톤 단건 조회 </summary>
 
-## 🔍 마일스톤 단건 조회
+## 마일스톤 단건 조회 🔍
 
 ### URL
 > `GET` /api/milestones/{id}
@@ -726,7 +726,7 @@
 <details>
 <summary> 💡 레이블 저장 </summary>
 
-## 🔍 레이블 저장
+## 레이블 저장 🔍
 
 ### URL
 > `POST` /api/labels
@@ -797,7 +797,7 @@
 <details>
 <summary> 💡 레이블 삭제 </summary>
 
-## 🔍 레이블 삭제
+## 레이블 삭제 🔍
 
 ### URL
 > `DELETE` /api/labels/{id}
@@ -831,7 +831,7 @@
 <details>
 <summary> 💡 레이블 수정</summary>
 
-## 🔍 레이블 수정
+## 레이블 수정 🔍
 
 ### URL
 > `POST` /api/labels/{id}
@@ -910,7 +910,7 @@
 <details>
 <summary> 💡 레이블 목록 조회 </summary>
 
-## 🔍 레이블 목록 조회
+## 레이블 목록 조회 🔍
 
 ### URL
 > `GET` /api/labels
@@ -1001,7 +1001,7 @@
 <details>
 <summary> 💡 담당자 목록 조회 </summary>
 
-## 🔍 담당자 목록 조회
+## 담당자 목록 조회 🔍
 
 ### URL
 > `GET` /api/assignees
@@ -1043,7 +1043,7 @@
 <details>
 <summary> 💡 댓글 작성 </summary>
 
-## 🔍 댓글 작성
+## 댓글 작성 🔍
 
 ### URL
 > `POST` /api/comments
@@ -1083,7 +1083,7 @@
 <details>
 <summary> 💡 댓글 삭제 </summary>
 
-## 🔍 댓글 삭제
+## 댓글 삭제 🔍
 
 ### URL
 > `DELETE` /api/comments/{id}
@@ -1115,7 +1115,7 @@
 <details>
 <summary> 💡 댓글 수정 </summary>
 
-## 🔍 댓글 수정 
+## 댓글 수정 🔍
 
 ### URL
 > `POST` /api/comments/{id}
