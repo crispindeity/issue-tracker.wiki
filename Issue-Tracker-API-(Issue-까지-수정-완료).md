@@ -6,12 +6,14 @@
 <details>
 <summary> 💡 이슈 저장 </summary>
 
-### Method Name, URL
-- `POST` /api/issues
-- Long save()
+### URL
+> `POST` /api/issues
+
+### Method Name
+> Long save()
 
 ### Request Parameter to Server
-- RequestSaveIssueDto.class
+> RequestSaveIssueDto.class
 
 ### Request Json
 ```json
@@ -30,7 +32,7 @@
 ```
 
 ### Exception 
-1. Title 이 공백인 경우에 발생하는 예외
+> Title 이 공백인 경우에 발생하는 예외
 ```json
 {
   "validationErrors": {
@@ -39,7 +41,7 @@
 }
 ```
 
-2. Title 이 50자를 넘었을 경우에 발생하는 예외
+> Title 이 50자를 넘었을 경우에 발생하는 예외
 ```json
 {
   "validationErrors": {
@@ -48,7 +50,7 @@
 }
 ```
 
-3. Content 이 800글자를 넘었을 경우에 발생하는 예외
+> Content 이 800글자를 넘었을 경우에 발생하는 예외
 ```json
 {
   "validationErrors" : {
@@ -57,7 +59,7 @@
 }
 ```
 
-4. 존재하지 않는 Member 가 Issue 를 저장하려하는 경우에 발생하는 예외 
+> 존재하지 않는 Member 가 Issue 를 저장하려하는 경우에 발생하는 예외 
 ```json
   "errorMessage" : "해당 Member 는 존재하지 않습니다."
 ```
@@ -68,12 +70,14 @@
 <details>
 <summary> 💡 이슈 삭제 </summary>
 
-### Method Name, URL
-- `DELETE` /api/issues/{id}
-- void delete()
+### URL
+> `DELETE` /api/issues/{id}
+
+### Method Name
+> void delete()
 
 ### Request Parameter to Server
-- Long id (삭제할 Issue ID)
+> Long id (삭제할 Issue ID)
 
 ### Response Json
 ```json
@@ -81,7 +85,7 @@
 ```
 
 ### Exception 
-1. 존재하지 않은 Issue ID 가 인자로 왔을 때 발생하는 예외
+> 존재하지 않은 Issue ID 가 인자로 왔을 때 발생하는 예외
 ```json
   "errorMessage" : "해당 Issue 는 존재하지 않습니다."
 ```
@@ -92,13 +96,15 @@
 <details>
 <summary> 💡 이슈 Title, Content 수정 </summary>
 
-### Method Name, URL
-- `POST` /api/issues/{id}
-- Long updateTitleWithContent()
+### URL
+> `POST` /api/issues/{id}
+
+### Method Name
+> Long updateTitleWithContent()
 
 ### Request Parameter to Server
-- Long id (수정할 Issue ID)
-- RequestUpdateIssueTitleWithContentDto.class
+> Long id (수정할 Issue ID) <br><br>
+> RequestUpdateIssueTitleWithContentDto.class
 
 ### Request Json
 ```json
@@ -114,7 +120,7 @@
 ```
 
 ### Exception 
-1. Title 이 공백인 경우에 발생하는 예외
+> Title 이 공백인 경우에 발생하는 예외
 ```json
 {
   "validationErrors": {
@@ -123,7 +129,7 @@
 }
 ```
 
-2. Title 이 50자를 넘었을 경우에 발생하는 예외
+> Title 이 50자를 넘었을 경우에 발생하는 예외
 ```json
 {
   "validationErrors": {
@@ -132,7 +138,7 @@
 }
 ```
 
-3. Content 이 800글자를 넘었을 경우에 발생하는 예외
+> Content 이 800글자를 넘었을 경우에 발생하는 예외
 ```json
 {
   "validationErrors" : {
@@ -141,7 +147,7 @@
 }
 ```
 
-4. 존재하지 않은 Issue ID 가 인자로 왔을 때 발생하는 예외
+> 존재하지 않은 Issue ID 가 인자로 왔을 때 발생하는 예외
 ```json
   "errorMessage" : "해당 Issue 는 존재하지 않습니다."
 ```
@@ -151,18 +157,20 @@
 <details>
 <summary> 💡 이슈의 Milestone, Labels, Assignees 수정 </summary>
 
-### Method Name, URL
-- `POST` /api/issues/{id}/{updateType}
-- Long updateIssueRelated()
+### URL
+> `POST` /api/issues/{id}/{updateType}
+
+### Method Name
+> Long updateIssueRelated()
 
 ### Request Parameter to Server
-- Long id (수정할 Issue ID)
-- String updateType (Milestone, Labels, assignees 중 하나의 타입)
-- RequestUpdateIssueRelatedDto.class
+> Long id (수정할 Issue ID) <br><br>
+> String updateType (Milestone, Labels, assignees 중 하나의 타입) <br><br>
+> RequestUpdateIssueRelatedDto.class 
 
 
 ### Request Json
-- 여기서 ID 는 Issue ID 가 아닌 `UpdateType 의 ID` 이다.
+> 여기서 ID 는 Issue ID 가 아닌 `UpdateType 의 ID` 이다.
 ```json
   "id" : 1
 ```
@@ -173,27 +181,27 @@
 ```
 
 ### Exception 
-1. 존재하지 않은 Issue ID 가 인자로 왔을 때 발생하는 예외
+> 존재하지 않은 Issue ID 가 인자로 왔을 때 발생하는 예외
 ```json
   "errorMessage" : "해당 Issue 는 존재하지 않습니다."
 ```
 
-2. 존재하지 않는 Milestone ID 가 인자로 왔을 때 발생하는 예외
+> 존재하지 않는 Milestone ID 가 인자로 왔을 때 발생하는 예외
 ```json
   "errorMessage" : "해당 Milestone 은 존재하지 않습니다."
 ```
 
-3. 존재하지 않는 Label ID 가 인자로 왔을 때 발생하는 예외
+> 존재하지 않는 Label ID 가 인자로 왔을 때 발생하는 예외
 ```json
   "errorMessage" : "해당 Label 은 존재하지 않습니다."
 ```
 
-4. 존재하지 않는 Assignee ID 가 인자로 왔을 때 발생하는 예외
+> 존재하지 않는 Assignee ID 가 인자로 왔을 때 발생하는 예외
 ```json
   "errorMessage" : "해당 Assignee 는 존재하지 않습니다."
 ```
 
-5. 존재하지 않는 UpdateType 이 인자로 왔을 때 발생하는 예외 (안 터짐 -> 로직 수정 예정)
+> 존재하지 않는 UpdateType 이 인자로 왔을 때 발생하는 예외 (안 터짐 -> 로직 수정 예정)
 ```json
   "errorMessage" : "해당 UpdateType 은 존재하지 않습니다."
 ```
@@ -204,12 +212,14 @@
 <details>
 <summary> 💡 체크박스를 통한 단일 또는 다중 이슈 수정 </summary>
 
-### Method Name, URL
-- `POST` /api/issues/action
-- void updateManyIssueStatus()
+### URL
+> `POST` /api/issues/action
+
+### Method Name
+> void updateManyIssueStatus()
 
 ### Request Parameter to Server
-- RequestUpdateManyIssueStatus.class
+> RequestUpdateManyIssueStatus.class
 
 
 ### Request Json
@@ -223,22 +233,24 @@
 <details>
 <summary> 💡 condition, page 에 따른 이슈목록 조회 </summary>
 
-### Method Name, URL
-- `GET` /api/issues?q= ~ ... ?page= ~
-- `간단한 필터링 예시`
-  - 아래와 같이 인코딩해서 요청해야한다.
-  - /api/issues?q=is%3Aopen%7C%5E%26milestone%3A%5BBE%5D+New+Week+1
-- ResponseReadAllIssueDto readIssueByCondition()
+### URL
+> `GET` /api/issues?q= ~ ... ?page= ~ <br><br>
+> `간단한 필터링 예시`
+  > 아래와 같이 인코딩해서 요청해야한다. <br><br>
+  > /api/issues?q=is%3Aopen%7C%5E%26milestone%3A%5BBE%5D+New+Week+1
+
+### Method Name
+> ResponseReadAllIssueDto readIssueByCondition()
 
 ### Request Parameter to Server
-- 해당 API 는 아래 두 개의 Query Parameter 를 받는다.
-- Default URL 로 /api/issues?q=is%3Aopen 을 사용한다.
+> 해당 API 는 아래 두 개의 Query Parameter 를 받는다. <br><br>
+> Default URL 로 /api/issues?q=is%3Aopen 을 사용한다.
 
 1. String condition
-- condition 내 인코딩 된 문자열을 담아 서버로 요청한다.
-- 이슈 상태, 마일스톤 제목, 레이블 제목, 어떤 담당자, 누가 썼는지, 나의 코멘트가 담겨있는지 를 필터링할 수 있다.
+> condition 내 인코딩 된 문자열을 담아 서버로 요청한다. <br><br>
+> 이슈 상태, 마일스톤 제목, 레이블 제목, 어떤 담당자, 누가 썼는지, 나의 코멘트가 담겨있는지 를 필터링할 수 있다. <br><br>
 2. String page 
-- Default Page 는 1이다.
+> Default Page 는 1이다. <br><br>
 
 ### Response Json
 ```json
@@ -332,12 +344,14 @@
 <details>
 <summary> 💡 이슈 단건조회 </summary>
 
-### Method Name, URL
-- `GET` /api/issues/{id}
-- ResponseIssueDto detail()
+### URL
+> `GET` /api/issues/{id}
+
+### Method Name
+> ResponseIssueDto detail()
 
 ### Request Parameter to Server
-- Long id (조회할 Issue ID)
+> Long id (조회할 Issue ID)
 
 ### Response Json
 ```json
@@ -382,7 +396,7 @@
 ```
 
 ### Exception 
-1. 존재하지 않은 Issue ID 가 인자로 왔을 때 발생하는 예외
+> 존재하지 않은 Issue ID 가 인자로 왔을 때 발생하는 예외
 ```json
   "errorMessage" : "해당 Issue 는 존재하지 않습니다."
 ```
