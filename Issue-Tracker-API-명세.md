@@ -4,6 +4,8 @@
 <summary>📌 Issue API</summary>
 <br>
 <details>
+
+## 이슈 저장
 <summary> 💡 이슈 저장 </summary>
 
 ### URL
