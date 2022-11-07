@@ -1,6 +1,8 @@
 ## 💡 Master Branch 
-### General
+### Back, Front Common
 > team-20
+
+<br>
 
 ## 💡 Develop Branch
 ### BackEnd
