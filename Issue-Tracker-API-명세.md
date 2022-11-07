@@ -1,4 +1,4 @@
-## 🔍 Issue Tracker API 명세
+## 📝 Issue Tracker API 명세
 
 <details>
 <summary>📌 Issue API</summary>
@@ -8,6 +8,7 @@
 <summary> 💡 이슈 저장 </summary>
 
 ## 🔍 이슈 저장
+
 ### URL
 > `POST` /api/issues
 
@@ -72,7 +73,7 @@
 <details>
 <summary> 🔍 이슈 삭제 </summary>
 
-## 이슈 삭제
+## 🔍 이슈 삭제
 
 ### URL
 > `DELETE` /api/issues/{id}
