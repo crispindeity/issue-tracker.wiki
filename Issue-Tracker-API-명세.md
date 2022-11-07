@@ -7,7 +7,7 @@
 
 <summary> 💡 이슈 저장 </summary>
 
-## 이슈 저장
+## 🔍 이슈 저장
 ### URL
 > `POST` /api/issues
 
@@ -70,7 +70,7 @@
 
 <br>
 <details>
-<summary> 💡 이슈 삭제 </summary>
+<summary> 🔍 이슈 삭제 </summary>
 
 ## 이슈 삭제
 
@@ -99,6 +99,8 @@
 <br>
 <details>
 <summary> 💡 이슈 Title, Content 수정 </summary>
+
+## 🔍 이슈 Title, Content 수정
 
 ### URL
 > `POST` /api/issues/{id}
@@ -161,6 +163,8 @@
 <details>
 <summary> 💡 이슈의 Milestone, Labels, Assignees 수정 </summary>
 
+## 🔍 이슈의 Milestone, Labels, Assignees 수정
+
 ### URL
 > `POST` /api/issues/{id}/{updateType}
 
@@ -216,6 +220,8 @@
 <details>
 <summary> 💡 체크박스를 통한 단일 또는 다중 이슈 수정 </summary>
 
+## 🔍 체크박스를 통한 단일 또는 다중 이슈 수정
+
 ### URL
 > `POST` /api/issues/action
 
@@ -236,6 +242,8 @@
 <br>
 <details>
 <summary> 💡 condition, page 에 따른 이슈목록 조회 </summary>
+
+## 🔍 condition, page 에 따른 이슈목록 조회
 
 ### URL
 > `GET` /api/issues?q= ~ ... ?page= ~ <br><br>
@@ -348,6 +356,8 @@
 <details>
 <summary> 💡 이슈 단건조회 </summary>
 
+## 🔍 이슈 단건조회
+
 ### URL
 > `GET` /api/issues/{id}
 
@@ -417,6 +427,8 @@
 <details>
 <summary> 💡 마일스톤 저장 </summary>
 
+## 🔍 마일스톤 저장
+
 ### URL
 > `POST` /api/milestones
 
@@ -476,6 +488,8 @@
 <details>
 <summary> 💡 마일스톤 삭제 </summary>
 
+## 🔍 마일스톤 삭제
+
 ### URL
 > `DELETE` /api/milestones/{id}
 
@@ -505,6 +519,8 @@
 
 <details>
 <summary> 💡 마일스톤 수정 </summary>
+
+## 🔍 마일스톤 수정
 
 ### URL
 > `POST` /api/milestones/{id}
@@ -571,7 +587,9 @@
 <br>
 
 <details>
-<summary> 💡 모든 마일스톤목록 조회 </summary>
+<summary> 💡 모든 마일스톤 목록 조회 </summary>
+
+## 🔍 모든 마일스톤 목록 조회
 
 ### URL
 > `GET` /api/milestones
@@ -621,7 +639,9 @@
 <br>
 
 <details>
-<summary> 💡 Open 또는 Closed 된 마일스톤목록 조회 </summary>
+<summary> 💡 Open 또는 Closed 된 마일스톤 목록 조회 </summary>
+
+## 🔍 Open 또는 Closed 된 마일스톤 목록 조회
 
 ### URL
 > `GET` /api/milestones?is=open <br><br>
@@ -665,7 +685,9 @@
 <br>
 
 <details>
-<summary> 💡 마일스톤 단건조회 </summary>
+<summary> 💡 마일스톤 단건 조회 </summary>
+
+## 🔍 마일스톤 단건 조회
 
 ### URL
 > `GET` /api/milestones/{id}
@@ -702,6 +724,8 @@
 <br>
 <details>
 <summary> 💡 레이블 저장 </summary>
+
+## 🔍 레이블 저장
 
 ### URL
 > `POST` /api/labels
@@ -772,6 +796,8 @@
 <details>
 <summary> 💡 레이블 삭제 </summary>
 
+## 🔍 레이블 삭제
+
 ### URL
 > `DELETE` /api/labels/{id}
 
@@ -803,6 +829,8 @@
 
 <details>
 <summary> 💡 레이블 수정</summary>
+
+## 🔍 레이블 수정
 
 ### URL
 > `POST` /api/labels/{id}
@@ -879,7 +907,9 @@
 <br>
 
 <details>
-<summary> 💡 레이블 목록조회 </summary>
+<summary> 💡 레이블 목록 조회 </summary>
+
+## 🔍 레이블 목록 조회
 
 ### URL
 > `GET` /api/labels
@@ -968,7 +998,9 @@
 <summary>📌 Assignee API</summary>
 
 <details>
-<summary> 💡 담당자 목록조회 </summary>
+<summary> 💡 담당자 목록 조회 </summary>
+
+## 🔍 담당자 목록 조회
 
 ### URL
 > `GET` /api/assignees
@@ -1010,6 +1042,8 @@
 <details>
 <summary> 💡 댓글 작성 </summary>
 
+## 🔍 댓글 작성
+
 ### URL
 > `POST` /api/comments
 
@@ -1048,6 +1082,8 @@
 <details>
 <summary> 💡 댓글 삭제 </summary>
 
+## 🔍 댓글 삭제
+
 ### URL
 > `DELETE` /api/comments/{id}
 
@@ -1077,6 +1113,8 @@
 
 <details>
 <summary> 💡 댓글 수정 </summary>
+
+## 🔍 댓글 수정 
 
 ### URL
 > `POST` /api/comments/{id}
