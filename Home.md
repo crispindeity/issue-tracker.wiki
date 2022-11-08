@@ -1,4 +1,4 @@
-# Team members
+# 👥 Team members
 ### `FE`
 - Millie
 - J
